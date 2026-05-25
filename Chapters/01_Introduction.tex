@@ -1,0 +1,33 @@
+% Introduction
+\part{Introduction}
+
+\chapter{Introduction}
+
+\section*{Context and Problem Statement}
+\addcontentsline{toc}{section}{Context and Problem Statement}
+
+The rapid evolution of \acrshort{5g} and emerging \acrshort{6g} networks has fundamentally transformed modern communication systems through the introduction of \acrshort{ns} and virtualization. These technologies enable multiple virtual networks to coexist on a shared physical infrastructure, each tailored to support heterogeneous services with distinct requirements, such as \acrshort{embb}, \acrshort{urllc}, and \acrshort{mmtc}.
+
+To enable this flexibility, network operators rely on \acrshort{sdn} and \acrshort{nfv}, which allow dynamic and programmable resource allocation across slices. However, despite these advancements, managing network resources efficiently remains a critical challenge due to the highly dynamic and unpredictable nature of traffic demands.
+
+Traditional static resource allocation ensures strict performance isolation between slices, but it often leads to significant resource underutilization when traffic demand is low. On the other hand, over-provisioning resources to handle peak demand is economically inefficient and impractical. Although dynamic resource sharing mechanisms have been proposed to improve utilization, they frequently compromise slice isolation, allowing traffic surges in one slice to negatively impact the \acrshort{qos} of others.
+
+Therefore, the fundamental challenge lies in designing an autonomous and intelligent resource management mechanism that maximizes resource utilization through dynamic resource lending while strictly maintaining \acrshort{sla}s and performance isolation across slices.
+
+\section*{Motivation and Contribution}
+\addcontentsline{toc}{section}{Motivation and Contribution}
+
+Recent state-of-the-art research has explored various \acrshort{ai}-based approaches, particularly \acrshort{rl} and game-theoretic models, to address the trade-off between efficiency and isolation in \acrshort{ns}. While these approaches have demonstrated promising results, they still suffer from several limitations.
+
+First, many existing methods, such as \acrshort{dqn}, rely on discrete action spaces, which restrict decision-making to predefined steps (e.g., fixed percentages of resource allocation). This limitation prevents fine-grained optimization of scarce radio resources in highly dynamic environments.
+
+Second, \acrshort{rl}-based models often exhibit poor generalization capabilities, as they are trained on specific traffic patterns and fail to adapt effectively to unseen conditions. In some cases, \acrshort{qos} degradation can reach up to \(44.5\%\) when traffic deviates from the training distribution.
+
+Furthermore, traditional policy gradient methods may suffer from instability and high variance during training, particularly in highly dynamic and mobile environments such as \acrshort{v2x} scenarios.
+
+To address these limitations, this thesis investigates the use of the \acrshort{ppo} algorithm, which is known for its stability, robustness, and ability to operate in continuous action spaces. Unlike discrete-action methods, \acrshort{ppo} enables fine-grained and adaptive resource allocation decisions, making it particularly suitable for dynamic resource lending scenarios in \acrshort{ns}.
+
+\section*{Thesis Organization}
+\addcontentsline{toc}{section}{Thesis Organization}
+
+This thesis is organized into four parts. \textbf{Part 2} provides background on \acrshort{5g} \acrshort{ns}, key enabling technologies, and the resource allocation problem. \textbf{Part 3} presents the state of the art, reviewing existing approaches for slice management, overload handling, and resource sharing. \textbf{Part 4} concludes the thesis and outlines future research directions.

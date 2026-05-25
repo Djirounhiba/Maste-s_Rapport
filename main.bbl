@@ -1,0 +1,1123 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{gupta2015survey}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=29941a55ce9570d3258751081c4834e7}{%
+           family={Gupta},
+           familyi={G\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=971d2195077f9ddb2a77e580f4511e54}{%
+           family={Jha},
+           familyi={J\bibinitperiod},
+           given={R.\bibnamedelimi K.},
+           giveni={R\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+      }
+      \strng{namehash}{620d7f1f55d11d70a22a628e7ef2cf5a}
+      \strng{fullhash}{620d7f1f55d11d70a22a628e7ef2cf5a}
+      \strng{fullhashraw}{620d7f1f55d11d70a22a628e7ef2cf5a}
+      \strng{bibnamehash}{620d7f1f55d11d70a22a628e7ef2cf5a}
+      \strng{authorbibnamehash}{620d7f1f55d11d70a22a628e7ef2cf5a}
+      \strng{authornamehash}{620d7f1f55d11d70a22a628e7ef2cf5a}
+      \strng{authorfullhash}{620d7f1f55d11d70a22a628e7ef2cf5a}
+      \strng{authorfullhashraw}{620d7f1f55d11d70a22a628e7ef2cf5a}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{A Survey of 5G Network: Architecture and Emerging Technologies}
+      \field{volume}{3}
+      \field{year}{2015}
+      \field{pages}{1206\bibrangedash 1232}
+      \range{pages}{27}
+    \endentry
+    \entry{li2017network}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=c9a3728dcc2397d1bab78a791b51779b}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{0b26886cabde4f6202af5174b37a09ec}
+      \strng{fullhash}{0b26886cabde4f6202af5174b37a09ec}
+      \strng{fullhashraw}{0b26886cabde4f6202af5174b37a09ec}
+      \strng{bibnamehash}{0b26886cabde4f6202af5174b37a09ec}
+      \strng{authorbibnamehash}{0b26886cabde4f6202af5174b37a09ec}
+      \strng{authornamehash}{0b26886cabde4f6202af5174b37a09ec}
+      \strng{authorfullhash}{0b26886cabde4f6202af5174b37a09ec}
+      \strng{authorfullhashraw}{0b26886cabde4f6202af5174b37a09ec}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Internet Computing}
+      \field{number}{5}
+      \field{title}{Network Slicing for 5G: Challenges and Opportunities}
+      \field{volume}{21}
+      \field{year}{2017}
+      \field{pages}{20\bibrangedash 27}
+      \range{pages}{8}
+    \endentry
+    \entry{cardenas2021enhancing}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=b9c16b3e7252e6f9be7221e9a84f7bae}{%
+           family={Cárdenas},
+           familyi={C\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=1be5d5123b55926fd7c576b26c68f209}{%
+           family={Fernández},
+           familyi={F\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+        {{hash=18d7e913c3f881975cb6df7f0d87375d}{%
+           family={Lentisco},
+           familyi={L\bibinitperiod},
+           given={C.\bibnamedelimi M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=361adc4173e791a0770534c62d9f20cb}{%
+           family={Moyano},
+           familyi={M\bibinitperiod},
+           given={R.\bibnamedelimi F.},
+           giveni={R\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=b8fd6c42cccea10f45761a1a2293f998}{%
+           family={Bellido},
+           familyi={B\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{ee86741045ed5bc884bb0d564409ceec}
+      \strng{fullhash}{ee576e41dc67f3d1c1e209a980409727}
+      \strng{fullhashraw}{ee576e41dc67f3d1c1e209a980409727}
+      \strng{bibnamehash}{ee86741045ed5bc884bb0d564409ceec}
+      \strng{authorbibnamehash}{ee86741045ed5bc884bb0d564409ceec}
+      \strng{authornamehash}{ee86741045ed5bc884bb0d564409ceec}
+      \strng{authorfullhash}{ee576e41dc67f3d1c1e209a980409727}
+      \strng{authorfullhashraw}{ee576e41dc67f3d1c1e209a980409727}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{Enhancing a 5G Network Slicing Management Model to Improve the Support of Mobile Virtual Network Operators}
+      \field{volume}{9}
+      \field{year}{2021}
+    \endentry
+    \entry{barakabitze2020network}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=aef35dbb7218f44cb82ef80deac3c5c5}{%
+           family={Barakabitze},
+           familyi={B\bibinitperiod},
+           given={A.\bibnamedelimi A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=abab6613b89edd44490cdf98902250c1}{%
+           family={Ahmad},
+           familyi={A\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=e2f68457d2542fdfac8bb82cc11c2e84}{%
+           family={Mijumbi},
+           familyi={M\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=c44acfa6d183ac8c3f6148b66d6518b9}{%
+           family={Hines},
+           familyi={H\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{e8a080b9cbf8b74ad958bc7431a74bba}
+      \strng{fullhash}{abddde09ac4e1bd885b68f9debb4b423}
+      \strng{fullhashraw}{abddde09ac4e1bd885b68f9debb4b423}
+      \strng{bibnamehash}{e8a080b9cbf8b74ad958bc7431a74bba}
+      \strng{authorbibnamehash}{e8a080b9cbf8b74ad958bc7431a74bba}
+      \strng{authornamehash}{e8a080b9cbf8b74ad958bc7431a74bba}
+      \strng{authorfullhash}{abddde09ac4e1bd885b68f9debb4b423}
+      \strng{authorfullhashraw}{abddde09ac4e1bd885b68f9debb4b423}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computer Networks}
+      \field{title}{5G network slicing using SDN and NFV: A survey of taxonomy, architectures and future challenges}
+      \field{volume}{167}
+      \field{year}{2020}
+      \field{pages}{106984}
+      \range{pages}{1}
+    \endentry
+    \entry{lagrange2020principes}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=951cad12e3b5c2cdd1faf182b57c4649}{%
+           family={Lagrange},
+           familyi={L\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{951cad12e3b5c2cdd1faf182b57c4649}
+      \strng{fullhash}{951cad12e3b5c2cdd1faf182b57c4649}
+      \strng{fullhashraw}{951cad12e3b5c2cdd1faf182b57c4649}
+      \strng{bibnamehash}{951cad12e3b5c2cdd1faf182b57c4649}
+      \strng{authorbibnamehash}{951cad12e3b5c2cdd1faf182b57c4649}
+      \strng{authornamehash}{951cad12e3b5c2cdd1faf182b57c4649}
+      \strng{authorfullhash}{951cad12e3b5c2cdd1faf182b57c4649}
+      \strng{authorfullhashraw}{951cad12e3b5c2cdd1faf182b57c4649}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Techniques de l'Ingénieur}
+      \field{title}{Principes du réseau cœur 5G}
+      \field{year}{2020}
+    \endentry
+    \entry{marsch2016preliminary}{report}{}{}
+      \name{author}{2}{}{%
+        {{hash=075ab46b09173e0ff98be29a8e1dd319}{%
+           family={Marsch},
+           familyi={M\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=b63a8e1f2294c4bc0ff4ec9e29c155b7}{%
+           family={{Da Silva}},
+           familyi={D\bibinitperiod},
+           given={I.},
+           giveni={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {5G PPP METIS-II}%
+      }
+      \strng{namehash}{39c87678b91cd7db717c6e049f00b1f6}
+      \strng{fullhash}{39c87678b91cd7db717c6e049f00b1f6}
+      \strng{fullhashraw}{39c87678b91cd7db717c6e049f00b1f6}
+      \strng{bibnamehash}{39c87678b91cd7db717c6e049f00b1f6}
+      \strng{authorbibnamehash}{39c87678b91cd7db717c6e049f00b1f6}
+      \strng{authornamehash}{39c87678b91cd7db717c6e049f00b1f6}
+      \strng{authorfullhash}{39c87678b91cd7db717c6e049f00b1f6}
+      \strng{authorfullhashraw}{39c87678b91cd7db717c6e049f00b1f6}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{White Paper}
+      \field{title}{Preliminary Views and Initial Considerations on 5G RAN Architecture and Functional Design}
+      \field{type}{techreport}
+      \field{year}{2016}
+    \endentry
+    \entry{popovski2018wireless}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=b62cff2f7e57c41024dcdeff40fe9ca6}{%
+           family={Popovski},
+           familyi={P\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=9c5fbd347185c420b10b2bef3245da13}{%
+           family={Trillingsgaard},
+           familyi={T\bibinitperiod},
+           given={K.\bibnamedelimi F.},
+           giveni={K\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=86f9265be6f1779d62ba37ef8aa3252b}{%
+           family={Simeone},
+           familyi={S\bibinitperiod},
+           given={O.},
+           giveni={O\bibinitperiod}}}%
+        {{hash=9bd7ab9ddf62c9150b74ae5bcfd6483a}{%
+           family={Durisi},
+           familyi={D\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{115c3993ae6e8c37faca86c79a7c401f}
+      \strng{fullhash}{90abb66f01ddac8733c93821e42653cc}
+      \strng{fullhashraw}{90abb66f01ddac8733c93821e42653cc}
+      \strng{bibnamehash}{115c3993ae6e8c37faca86c79a7c401f}
+      \strng{authorbibnamehash}{115c3993ae6e8c37faca86c79a7c401f}
+      \strng{authornamehash}{115c3993ae6e8c37faca86c79a7c401f}
+      \strng{authorfullhash}{90abb66f01ddac8733c93821e42653cc}
+      \strng{authorfullhashraw}{90abb66f01ddac8733c93821e42653cc}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{5G Wireless Network Slicing for eMBB, URLLC, and mMTC: A Communication-Theoretic View}
+      \field{volume}{6}
+      \field{year}{2018}
+      \field{pages}{55765\bibrangedash 55779}
+      \range{pages}{15}
+    \endentry
+    \entry{kurose2021computer}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=f7e2a538f9154730045515525a52bb35}{%
+           family={Kurose},
+           familyi={K\bibinitperiod},
+           given={J.\bibnamedelimi F.},
+           giveni={J\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=5ed2f212850e37b6106e182f449b74ca}{%
+           family={Ross},
+           familyi={R\bibinitperiod},
+           given={K.\bibnamedelimi W.},
+           giveni={K\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Pearson}%
+      }
+      \strng{namehash}{7af9d40c3e74f82452e1c82d887d7fb0}
+      \strng{fullhash}{7af9d40c3e74f82452e1c82d887d7fb0}
+      \strng{fullhashraw}{7af9d40c3e74f82452e1c82d887d7fb0}
+      \strng{bibnamehash}{7af9d40c3e74f82452e1c82d887d7fb0}
+      \strng{authorbibnamehash}{7af9d40c3e74f82452e1c82d887d7fb0}
+      \strng{authornamehash}{7af9d40c3e74f82452e1c82d887d7fb0}
+      \strng{authorfullhash}{7af9d40c3e74f82452e1c82d887d7fb0}
+      \strng{authorfullhashraw}{7af9d40c3e74f82452e1c82d887d7fb0}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{8th, Global Edition}
+      \field{title}{Computer Networking: A Top-Down Approach}
+      \field{year}{2021}
+    \endentry
+    \entry{subedi2021network}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=8e093d32e025bc2a55e2300ae3d9ff2b}{%
+           family={Subedi},
+           familyi={S\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c0139c1ec15a8f34a6bf55602953f09c}
+      \strng{fullhash}{c0139c1ec15a8f34a6bf55602953f09c}
+      \strng{fullhashraw}{c0139c1ec15a8f34a6bf55602953f09c}
+      \strng{bibnamehash}{c0139c1ec15a8f34a6bf55602953f09c}
+      \strng{authorbibnamehash}{c0139c1ec15a8f34a6bf55602953f09c}
+      \strng{authornamehash}{c0139c1ec15a8f34a6bf55602953f09c}
+      \strng{authorfullhash}{c0139c1ec15a8f34a6bf55602953f09c}
+      \strng{authorfullhashraw}{c0139c1ec15a8f34a6bf55602953f09c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Wireless Communications and Networking}
+      \field{title}{Network slicing: a next generation 5G perspective}
+      \field{year}{2021}
+    \endentry
+    \entry{bertenyi2018ng}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=10396951fc6bb5db343b621d7a793094}{%
+           family={Bertenyi},
+           familyi={B\bibinitperiod},
+           given={Balazs},
+           giveni={B\bibinitperiod}}}%
+        {{hash=eb1aeb2d6b241afadaeb62a955c3b8a3}{%
+           family={Burbidge},
+           familyi={B\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod}}}%
+        {{hash=8f43087ab56da9d2be64b148dfe660cc}{%
+           family={Masini},
+           familyi={M\bibinitperiod},
+           given={Gino},
+           giveni={G\bibinitperiod}}}%
+        {{hash=71267f511a2bebf03a97b8bb333029a7}{%
+           family={Sirotkin},
+           familyi={S\bibinitperiod},
+           given={Sasha},
+           giveni={S\bibinitperiod}}}%
+        {{hash=3ad3c382ab1fe8a7a3d60dcb18e54afe}{%
+           family={Gao},
+           familyi={G\bibinitperiod},
+           given={Yin},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6b7586a3880c40c2a069a6b32b6f9a1}
+      \strng{fullhash}{86094bdc610922b2315dfb4dd7ed12b1}
+      \strng{fullhashraw}{86094bdc610922b2315dfb4dd7ed12b1}
+      \strng{bibnamehash}{b6b7586a3880c40c2a069a6b32b6f9a1}
+      \strng{authorbibnamehash}{b6b7586a3880c40c2a069a6b32b6f9a1}
+      \strng{authornamehash}{b6b7586a3880c40c2a069a6b32b6f9a1}
+      \strng{authorfullhash}{86094bdc610922b2315dfb4dd7ed12b1}
+      \strng{authorfullhashraw}{86094bdc610922b2315dfb4dd7ed12b1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of ICT}
+      \field{title}{NG Radio Access Network (NG-RAN)}
+      \field{volume}{6}
+      \field{year}{2018}
+      \field{pages}{59\bibrangedash 76}
+      \range{pages}{18}
+    \endentry
+    \entry{ahmed2021harq}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=412516eb32642e250369cbd75713ecd4}{%
+           family={Ahmed},
+           familyi={A\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{29be84021423a5c8be024913051fd9d0}
+      \strng{fullhash}{29be84021423a5c8be024913051fd9d0}
+      \strng{fullhashraw}{29be84021423a5c8be024913051fd9d0}
+      \strng{bibnamehash}{29be84021423a5c8be024913051fd9d0}
+      \strng{authorbibnamehash}{29be84021423a5c8be024913051fd9d0}
+      \strng{authornamehash}{29be84021423a5c8be024913051fd9d0}
+      \strng{authorfullhash}{29be84021423a5c8be024913051fd9d0}
+      \strng{authorfullhashraw}{29be84021423a5c8be024913051fd9d0}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Communications Surveys \& Tutorials}
+      \field{title}{Hybrid Automatic Repeat Request (HARQ) in Wireless Communications Systems and Standards: A Contemporary Survey}
+      \field{year}{2021}
+    \endentry
+    \entry{reddy2021downlink}{inproceedings}{}{}
+      \name{author}{4}{}{%
+        {{hash=d79aa893cdf9be570762e94430c3ab50}{%
+           family={{Reddy M.}},
+           familyi={R\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=dfd5b0ab5eec358e450ee1b64aed9746}{%
+           family={Mounika},
+           familyi={M\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=40faa1bc69980517511d12eb5ab3c8bb}{%
+           family={Kumar},
+           familyi={K\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=25d2b5adfe6b2e2b0fb1683cd5e78a88}{%
+           family={Kuchi},
+           familyi={K\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{1adab88b560f85fb488aac03a04503e1}
+      \strng{fullhash}{ee3a228bbfba275c217a3d45036687f0}
+      \strng{fullhashraw}{ee3a228bbfba275c217a3d45036687f0}
+      \strng{bibnamehash}{1adab88b560f85fb488aac03a04503e1}
+      \strng{authorbibnamehash}{1adab88b560f85fb488aac03a04503e1}
+      \strng{authornamehash}{1adab88b560f85fb488aac03a04503e1}
+      \strng{authorfullhash}{ee3a228bbfba275c217a3d45036687f0}
+      \strng{authorfullhashraw}{ee3a228bbfba275c217a3d45036687f0}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the National Conference on Communications (NCC)}
+      \field{title}{Downlink Resource Allocation for 5G-NR Massive MIMO Systems}
+      \field{year}{2021}
+    \endentry
+    \entry{chahbar2021comprehensive}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=09ca20efeb166dc39e1bdd5ff6fe057a}{%
+           family={Chahbar},
+           familyi={C\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=b03b95b0c857a055c0ee0910f20bd5ea}{%
+           family={Diaz},
+           familyi={D\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+        {{hash=122ff14eef8ffa89ffa9077a83d610d7}{%
+           family={Dandoush},
+           familyi={D\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=164b84ec4c7d82552c6189d40db83334}{%
+           family={Cérin},
+           familyi={C\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=a69417b1b7bf8acf884325a486a9860a}{%
+           family={Ghoumid},
+           familyi={G\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{9fcdcd2fe8ad2b19d1ed9d7e552bf930}
+      \strng{fullhash}{b58d285cbbe0b01269b4b06b12ffd1db}
+      \strng{fullhashraw}{b58d285cbbe0b01269b4b06b12ffd1db}
+      \strng{bibnamehash}{9fcdcd2fe8ad2b19d1ed9d7e552bf930}
+      \strng{authorbibnamehash}{9fcdcd2fe8ad2b19d1ed9d7e552bf930}
+      \strng{authornamehash}{9fcdcd2fe8ad2b19d1ed9d7e552bf930}
+      \strng{authorfullhash}{b58d285cbbe0b01269b4b06b12ffd1db}
+      \strng{authorfullhashraw}{b58d285cbbe0b01269b4b06b12ffd1db}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Network and Service Management}
+      \field{title}{A Comprehensive Survey on the E2E 5G Network Slicing Model}
+      \field{year}{2021}
+    \endentry
+    \entry{chien2020resource}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=7065caaef2a1f665917d33ae3d255220}{%
+           family={Chien},
+           familyi={C\bibinitperiod},
+           given={W.\bibnamedelimi C.},
+           giveni={W\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=3fc2ae57f88f02419e3341ed50d727db}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={S.\bibnamedelimi Y.},
+           giveni={S\bibinitperiod\bibinitdelim Y\bibinitperiod}}}%
+        {{hash=251529c6c5157fcac0e8181e83213d01}{%
+           family={Lai},
+           familyi={L\bibinitperiod},
+           given={C.\bibnamedelimi F.},
+           giveni={C\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=31f6f92ae2094b54e287f8537c8a3bcc}{%
+           family={Chao},
+           familyi={C\bibinitperiod},
+           given={H.\bibnamedelimi C.},
+           giveni={H\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \strng{namehash}{8bc1b9a99d906cd1713d73d66dc2a17a}
+      \strng{fullhash}{df3ba22fa43b4fde65be2cf4baa2a327}
+      \strng{fullhashraw}{df3ba22fa43b4fde65be2cf4baa2a327}
+      \strng{bibnamehash}{8bc1b9a99d906cd1713d73d66dc2a17a}
+      \strng{authorbibnamehash}{8bc1b9a99d906cd1713d73d66dc2a17a}
+      \strng{authornamehash}{8bc1b9a99d906cd1713d73d66dc2a17a}
+      \strng{authorfullhash}{df3ba22fa43b4fde65be2cf4baa2a327}
+      \strng{authorfullhashraw}{df3ba22fa43b4fde65be2cf4baa2a327}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Information Processing Systems}
+      \field{number}{4}
+      \field{title}{Resource Management in 5G Mobile Networks: Survey and Challenges}
+      \field{volume}{16}
+      \field{year}{2020}
+      \field{pages}{896\bibrangedash 914}
+      \range{pages}{19}
+    \endentry
+    \entry{wang2020resource}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=71de7ec3ae52f99408f69914e507d5ac}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={R.\bibnamedelimi J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{a029628585306424ab7b808452efa683}
+      \strng{fullhash}{a029628585306424ab7b808452efa683}
+      \strng{fullhashraw}{a029628585306424ab7b808452efa683}
+      \strng{bibnamehash}{a029628585306424ab7b808452efa683}
+      \strng{authorbibnamehash}{a029628585306424ab7b808452efa683}
+      \strng{authornamehash}{a029628585306424ab7b808452efa683}
+      \strng{authorfullhash}{a029628585306424ab7b808452efa683}
+      \strng{authorfullhashraw}{a029628585306424ab7b808452efa683}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{Resource Allocation in 5G with NOMA-Based Mixed Numerology Systems}
+      \field{year}{2020}
+    \endentry
+    \entry{ajibare2019resource}{report}{}{}
+      \name{author}{2}{}{%
+        {{hash=979d38f65694e42222dc606960088bb0}{%
+           family={Ajibare},
+           familyi={A\bibinitperiod},
+           given={A.\bibnamedelimi T.},
+           giveni={A\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=e02aeef408eba517890c575a34938a1d}{%
+           family={Falowo},
+           familyi={F\bibinitperiod},
+           given={O.\bibnamedelimi E.},
+           giveni={O\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {University of Cape Town}%
+      }
+      \strng{namehash}{85048dc3897be991a98247cb8dcbd018}
+      \strng{fullhash}{85048dc3897be991a98247cb8dcbd018}
+      \strng{fullhashraw}{85048dc3897be991a98247cb8dcbd018}
+      \strng{bibnamehash}{85048dc3897be991a98247cb8dcbd018}
+      \strng{authorbibnamehash}{85048dc3897be991a98247cb8dcbd018}
+      \strng{authornamehash}{85048dc3897be991a98247cb8dcbd018}
+      \strng{authorfullhash}{85048dc3897be991a98247cb8dcbd018}
+      \strng{authorfullhashraw}{85048dc3897be991a98247cb8dcbd018}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Resource Allocation and Admission Control Strategy for 5G Networks Using Slices and Users Priorities}
+      \field{type}{techreport}
+      \field{year}{2019}
+    \endentry
+    \entry{mamane2022scheduling}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=6ae310985129d2745412b7708217f728}{%
+           family={Mamane},
+           familyi={M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{90a9f3c4a9f66754aca6225b39793fcc}
+      \strng{fullhash}{90a9f3c4a9f66754aca6225b39793fcc}
+      \strng{fullhashraw}{90a9f3c4a9f66754aca6225b39793fcc}
+      \strng{bibnamehash}{90a9f3c4a9f66754aca6225b39793fcc}
+      \strng{authorbibnamehash}{90a9f3c4a9f66754aca6225b39793fcc}
+      \strng{authornamehash}{90a9f3c4a9f66754aca6225b39793fcc}
+      \strng{authorfullhash}{90a9f3c4a9f66754aca6225b39793fcc}
+      \strng{authorfullhashraw}{90a9f3c4a9f66754aca6225b39793fcc}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{Scheduling Algorithms for 5G Networks and Beyond: Classification and Survey}
+      \field{year}{2022}
+    \endentry
+    \entry{haibeh2022survey}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=edd3b094388158e3acbe73597bc9ce17}{%
+           family={Haibeh},
+           familyi={H\bibinitperiod},
+           given={L.\bibnamedelimi A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{a88219e6ff46634bd57d4c9205c531a2}
+      \strng{fullhash}{a88219e6ff46634bd57d4c9205c531a2}
+      \strng{fullhashraw}{a88219e6ff46634bd57d4c9205c531a2}
+      \strng{bibnamehash}{a88219e6ff46634bd57d4c9205c531a2}
+      \strng{authorbibnamehash}{a88219e6ff46634bd57d4c9205c531a2}
+      \strng{authornamehash}{a88219e6ff46634bd57d4c9205c531a2}
+      \strng{authorfullhash}{a88219e6ff46634bd57d4c9205c531a2}
+      \strng{authorfullhashraw}{a88219e6ff46634bd57d4c9205c531a2}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{A Survey on Mobile Edge Computing Infrastructure: Design, Resource Management, and Optimization Approaches}
+      \field{year}{2022}
+    \endentry
+    \entry{li2017drl}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=66d548e0e670e107fc4a80dc0c3825b3}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{66d548e0e670e107fc4a80dc0c3825b3}
+      \strng{fullhash}{66d548e0e670e107fc4a80dc0c3825b3}
+      \strng{fullhashraw}{66d548e0e670e107fc4a80dc0c3825b3}
+      \strng{bibnamehash}{66d548e0e670e107fc4a80dc0c3825b3}
+      \strng{authorbibnamehash}{66d548e0e670e107fc4a80dc0c3825b3}
+      \strng{authornamehash}{66d548e0e670e107fc4a80dc0c3825b3}
+      \strng{authorfullhash}{66d548e0e670e107fc4a80dc0c3825b3}
+      \strng{authorfullhashraw}{66d548e0e670e107fc4a80dc0c3825b3}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{arXiv preprint arXiv:1701.07274}
+      \field{title}{Deep Reinforcement Learning: An Overview}
+      \field{year}{2017}
+    \endentry
+    \entry{arulkumaran2017deep}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=67e44cb28c717fe7df7cc65361cc4695}{%
+           family={Arulkumaran},
+           familyi={A\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+        {{hash=67644e64ce48de5edac8b0b7250e390c}{%
+           family={Deisenroth},
+           familyi={D\bibinitperiod},
+           given={M.\bibnamedelimi P.},
+           giveni={M\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=7c3c373ec014e623165d33d2168a506d}{%
+           family={Brundage},
+           familyi={B\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=e7b3f84a0c7173d158d028a90a101d20}{%
+           family={Bharath},
+           familyi={B\bibinitperiod},
+           given={A.\bibnamedelimi A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{10c349e655315fd35c4fa697c8c7e230}
+      \strng{fullhash}{63ec1a046be67f94bbd9092641f1e248}
+      \strng{fullhashraw}{63ec1a046be67f94bbd9092641f1e248}
+      \strng{bibnamehash}{10c349e655315fd35c4fa697c8c7e230}
+      \strng{authorbibnamehash}{10c349e655315fd35c4fa697c8c7e230}
+      \strng{authornamehash}{10c349e655315fd35c4fa697c8c7e230}
+      \strng{authorfullhash}{63ec1a046be67f94bbd9092641f1e248}
+      \strng{authorfullhashraw}{63ec1a046be67f94bbd9092641f1e248}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Signal Processing Magazine}
+      \field{number}{6}
+      \field{title}{Deep Reinforcement Learning: A Brief Survey}
+      \field{volume}{34}
+      \field{year}{2017}
+      \field{pages}{26\bibrangedash 38}
+      \range{pages}{13}
+    \endentry
+    \entry{taheri2024ppo}{misc}{}{}
+      \name{author}{3}{}{%
+        {{hash=af61ceaed79dc36a293c41520bb7b33a}{%
+           family={Taheri},
+           familyi={T\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod}}}%
+        {{hash=bd8d9e7ab94366a65213da44d0440af5}{%
+           family={Hosseini},
+           familyi={H\bibinitperiod},
+           given={S.\bibnamedelimi R.},
+           giveni={S\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=f07875980d09eeb1f1734e780e1c8431}{%
+           family={Nekoui},
+           familyi={N\bibinitperiod},
+           given={M.\bibnamedelimi A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{081e538682fca528b1a65449e10da163}
+      \strng{fullhash}{081e538682fca528b1a65449e10da163}
+      \strng{fullhashraw}{081e538682fca528b1a65449e10da163}
+      \strng{bibnamehash}{081e538682fca528b1a65449e10da163}
+      \strng{authorbibnamehash}{081e538682fca528b1a65449e10da163}
+      \strng{authornamehash}{081e538682fca528b1a65449e10da163}
+      \strng{authorfullhash}{081e538682fca528b1a65449e10da163}
+      \strng{authorfullhashraw}{081e538682fca528b1a65449e10da163}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{arXiv preprint arXiv:2405.16266}
+      \field{title}{Deep Reinforcement Learning with Enhanced PPO for Safe Mobile Robot Navigation}
+      \field{year}{2024}
+    \endentry
+    \entry{siboo2023ddpg}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=4c01e13049a23734f2d53cdfb247a2cb}{%
+           family={Siboo},
+           familyi={S\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=5849c9038498843b9de5403c4033f171}{%
+           family={Bhattacharyya},
+           familyi={B\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=507e300348a9094b9e6014a4eb8865b4}{%
+           family={Raj},
+           familyi={R\bibinitperiod},
+           given={R.\bibnamedelimi N.},
+           giveni={R\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+        {{hash=9901fe01c36499e771905f10030ff6ad}{%
+           family={Ashwin},
+           familyi={A\bibinitperiod},
+           given={S.\bibnamedelimi H.},
+           giveni={S\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+      }
+      \strng{namehash}{93d74bc0459e0593929edb6b241657ff}
+      \strng{fullhash}{4258614af51eb393b8c84d9461555b93}
+      \strng{fullhashraw}{4258614af51eb393b8c84d9461555b93}
+      \strng{bibnamehash}{93d74bc0459e0593929edb6b241657ff}
+      \strng{authorbibnamehash}{93d74bc0459e0593929edb6b241657ff}
+      \strng{authornamehash}{93d74bc0459e0593929edb6b241657ff}
+      \strng{authorfullhash}{4258614af51eb393b8c84d9461555b93}
+      \strng{authorfullhashraw}{4258614af51eb393b8c84d9461555b93}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{An Empirical Study of DDPG and PPO-Based Reinforcement Learning Algorithms for Autonomous Driving}
+      \field{volume}{11}
+      \field{year}{2023}
+      \field{pages}{3330665}
+      \range{pages}{1}
+    \endentry
+    \entry{srinivasan2023vnf}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=0556c3e352e604ccfcc7088fc0cf0499}{%
+           family={Srinivasan},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{94b0d43136652c470d95a4fb7f84189e}
+      \strng{fullhash}{94b0d43136652c470d95a4fb7f84189e}
+      \strng{fullhashraw}{94b0d43136652c470d95a4fb7f84189e}
+      \strng{bibnamehash}{94b0d43136652c470d95a4fb7f84189e}
+      \strng{authorbibnamehash}{94b0d43136652c470d95a4fb7f84189e}
+      \strng{authornamehash}{94b0d43136652c470d95a4fb7f84189e}
+      \strng{authorfullhash}{94b0d43136652c470d95a4fb7f84189e}
+      \strng{authorfullhashraw}{94b0d43136652c470d95a4fb7f84189e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Network and Service Management}
+      \field{title}{VNF-Enabled 5G Network Orchestration Framework for Slice Creation, Isolation and Management}
+      \field{year}{2023}
+    \endentry
+    \entry{venkatapathy2024dsims}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=115009fff8571fb5101eb270e61394e8}{%
+           family={Venkatapathy},
+           familyi={V\bibinitperiod}}}%
+      }
+      \strng{namehash}{392bd3c1d99b2eeb4aa6f8a9921c7c4c}
+      \strng{fullhash}{392bd3c1d99b2eeb4aa6f8a9921c7c4c}
+      \strng{fullhashraw}{392bd3c1d99b2eeb4aa6f8a9921c7c4c}
+      \strng{bibnamehash}{392bd3c1d99b2eeb4aa6f8a9921c7c4c}
+      \strng{authorbibnamehash}{392bd3c1d99b2eeb4aa6f8a9921c7c4c}
+      \strng{authornamehash}{392bd3c1d99b2eeb4aa6f8a9921c7c4c}
+      \strng{authorfullhash}{392bd3c1d99b2eeb4aa6f8a9921c7c4c}
+      \strng{authorfullhashraw}{392bd3c1d99b2eeb4aa6f8a9921c7c4c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{Slice-aware 5G network orchestration framework based on dual-slice isolation and management strategy (D-SIMS)}
+      \field{year}{2024}
+    \endentry
+    \entry{dandoush2024llm}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=122ff14eef8ffa89ffa9077a83d610d7}{%
+           family={Dandoush},
+           familyi={D\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{17cc5d1afffb06f3935c4a5f13c47d49}
+      \strng{fullhash}{17cc5d1afffb06f3935c4a5f13c47d49}
+      \strng{fullhashraw}{17cc5d1afffb06f3935c4a5f13c47d49}
+      \strng{bibnamehash}{17cc5d1afffb06f3935c4a5f13c47d49}
+      \strng{authorbibnamehash}{17cc5d1afffb06f3935c4a5f13c47d49}
+      \strng{authornamehash}{17cc5d1afffb06f3935c4a5f13c47d49}
+      \strng{authorfullhash}{17cc5d1afffb06f3935c4a5f13c47d49}
+      \strng{authorfullhashraw}{17cc5d1afffb06f3935c4a5f13c47d49}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Communications Magazine}
+      \field{title}{Large Language Models meet Network Slicing Management and Orchestration}
+      \field{year}{2024}
+    \endentry
+    \entry{sulaiman2023generalizable}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=b1545e226f4d608192d45461a36b4c01}{%
+           family={Sulaiman},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{5a633bfc7cc86b6a4ad9a089921491d1}
+      \strng{fullhash}{5a633bfc7cc86b6a4ad9a089921491d1}
+      \strng{fullhashraw}{5a633bfc7cc86b6a4ad9a089921491d1}
+      \strng{bibnamehash}{5a633bfc7cc86b6a4ad9a089921491d1}
+      \strng{authorbibnamehash}{5a633bfc7cc86b6a4ad9a089921491d1}
+      \strng{authornamehash}{5a633bfc7cc86b6a4ad9a089921491d1}
+      \strng{authorfullhash}{5a633bfc7cc86b6a4ad9a089921491d1}
+      \strng{authorfullhashraw}{5a633bfc7cc86b6a4ad9a089921491d1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Network and Service Management}
+      \field{title}{Generalizable Resource Scaling of 5G Slices using Constrained Reinforcement Learning}
+      \field{year}{2023}
+    \endentry
+    \entry{khodapanah2020framework}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=6a3f4e9f46b1b25b5f014f1fa68ba67e}{%
+           family={Khodapanah},
+           familyi={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{5481672f319ef3814d8df343d8b85311}
+      \strng{fullhash}{5481672f319ef3814d8df343d8b85311}
+      \strng{fullhashraw}{5481672f319ef3814d8df343d8b85311}
+      \strng{bibnamehash}{5481672f319ef3814d8df343d8b85311}
+      \strng{authorbibnamehash}{5481672f319ef3814d8df343d8b85311}
+      \strng{authornamehash}{5481672f319ef3814d8df343d8b85311}
+      \strng{authorfullhash}{5481672f319ef3814d8df343d8b85311}
+      \strng{authorfullhashraw}{5481672f319ef3814d8df343d8b85311}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Network and Service Management}
+      \field{title}{Framework for Slice-Aware Radio Resource Management Utilizing Artificial Neural Networks}
+      \field{year}{2020}
+    \endentry
+    \entry{khan2022efficient}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=b9972f46c1e52797d66236b118d29709}{%
+           family={Khan},
+           familyi={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{36a4e365b6848faf47768c4ea9d44582}
+      \strng{fullhash}{36a4e365b6848faf47768c4ea9d44582}
+      \strng{fullhashraw}{36a4e365b6848faf47768c4ea9d44582}
+      \strng{bibnamehash}{36a4e365b6848faf47768c4ea9d44582}
+      \strng{authorbibnamehash}{36a4e365b6848faf47768c4ea9d44582}
+      \strng{authornamehash}{36a4e365b6848faf47768c4ea9d44582}
+      \strng{authorfullhash}{36a4e365b6848faf47768c4ea9d44582}
+      \strng{authorfullhashraw}{36a4e365b6848faf47768c4ea9d44582}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{Efficient and reliable hybrid deep learning-enabled model for congestion control in 5G/6G networks}
+      \field{year}{2022}
+    \endentry
+    \entry{perveen2025scan}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=761a9a8eb832de4592fb4266c20c820d}{%
+           family={Perveen},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{1b1f99ba04b3c0578d3ec11bbc65f052}
+      \strng{fullhash}{1b1f99ba04b3c0578d3ec11bbc65f052}
+      \strng{fullhashraw}{1b1f99ba04b3c0578d3ec11bbc65f052}
+      \strng{bibnamehash}{1b1f99ba04b3c0578d3ec11bbc65f052}
+      \strng{authorbibnamehash}{1b1f99ba04b3c0578d3ec11bbc65f052}
+      \strng{authornamehash}{1b1f99ba04b3c0578d3ec11bbc65f052}
+      \strng{authorfullhash}{1b1f99ba04b3c0578d3ec11bbc65f052}
+      \strng{authorfullhashraw}{1b1f99ba04b3c0578d3ec11bbc65f052}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Network and Service Management}
+      \field{title}{SCAN: ML-based Slice Congestion and Admission Network Controller}
+      \field{year}{2025}
+    \endentry
+    \entry{yarkina2022multitenant}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=af2581b747d300d59b207ce6f3eee918}{%
+           family={Yarkina},
+           familyi={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{4b376acc3508a8fd808b69f9d7b46172}
+      \strng{fullhash}{4b376acc3508a8fd808b69f9d7b46172}
+      \strng{fullhashraw}{4b376acc3508a8fd808b69f9d7b46172}
+      \strng{bibnamehash}{4b376acc3508a8fd808b69f9d7b46172}
+      \strng{authorbibnamehash}{4b376acc3508a8fd808b69f9d7b46172}
+      \strng{authornamehash}{4b376acc3508a8fd808b69f9d7b46172}
+      \strng{authorfullhash}{4b376acc3508a8fd808b69f9d7b46172}
+      \strng{authorfullhashraw}{4b376acc3508a8fd808b69f9d7b46172}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Network and Service Management}
+      \field{title}{Multi-tenant resource sharing with equitable-priority-based performance isolation}
+      \field{year}{2022}
+    \endentry
+    \entry{mumtaz2022interslice}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=0ce1caf5064a231c4181f2ee7a5d4e82}{%
+           family={Mumtaz},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{9e65333af05df62ab1e52c7780fcfb37}
+      \strng{fullhash}{9e65333af05df62ab1e52c7780fcfb37}
+      \strng{fullhashraw}{9e65333af05df62ab1e52c7780fcfb37}
+      \strng{bibnamehash}{9e65333af05df62ab1e52c7780fcfb37}
+      \strng{authorbibnamehash}{9e65333af05df62ab1e52c7780fcfb37}
+      \strng{authornamehash}{9e65333af05df62ab1e52c7780fcfb37}
+      \strng{authorfullhash}{9e65333af05df62ab1e52c7780fcfb37}
+      \strng{authorfullhashraw}{9e65333af05df62ab1e52c7780fcfb37}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{Inter-slice resource management for 5G RAN using Markov Decision Process}
+      \field{year}{2022}
+    \endentry
+    \entry{nikolaidis2024robust}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=e8c8f90123c607e62a4165576bfcb418}{%
+           family={Nikolaidis},
+           familyi={N\bibinitperiod}}}%
+        {{hash=45b87db41de1670a175c24c5f6b97905}{%
+           family={Baras},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{8ded962ae67473d1c27224074d3f255e}
+      \strng{fullhash}{8ded962ae67473d1c27224074d3f255e}
+      \strng{fullhashraw}{8ded962ae67473d1c27224074d3f255e}
+      \strng{bibnamehash}{8ded962ae67473d1c27224074d3f255e}
+      \strng{authorbibnamehash}{8ded962ae67473d1c27224074d3f255e}
+      \strng{authornamehash}{8ded962ae67473d1c27224074d3f255e}
+      \strng{authorfullhash}{8ded962ae67473d1c27224074d3f255e}
+      \strng{authorfullhashraw}{8ded962ae67473d1c27224074d3f255e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Network and Service Management}
+      \field{title}{Robust Resource Sharing in Network Slicing via Hypothesis Testing}
+      \field{year}{2024}
+    \endentry
+    \entry{said2025dql}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=d2a4281488e04a0f6bdd8639567f8e7d}{%
+           family={Said},
+           familyi={S\bibinitperiod}}}%
+        {{hash=2df7ec856bada6e1ace038a720f5df44}{%
+           family={Lehsaini},
+           familyi={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{b5e89031ddac0df9e964522284e5efd2}
+      \strng{fullhash}{b5e89031ddac0df9e964522284e5efd2}
+      \strng{fullhashraw}{b5e89031ddac0df9e964522284e5efd2}
+      \strng{bibnamehash}{b5e89031ddac0df9e964522284e5efd2}
+      \strng{authorbibnamehash}{b5e89031ddac0df9e964522284e5efd2}
+      \strng{authornamehash}{b5e89031ddac0df9e964522284e5efd2}
+      \strng{authorfullhash}{b5e89031ddac0df9e964522284e5efd2}
+      \strng{authorfullhashraw}{b5e89031ddac0df9e964522284e5efd2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Vehicular Technology}
+      \field{title}{A Deep Q-Learning Approach for an Efficient Resource Management in Vehicle-to-Everything Slicing Environment}
+      \field{year}{2025}
+    \endentry
+    \entry{diallo2025trade5g}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=e10b38d2ba381ca0d6845e9b306cb010}{%
+           family={Diallo},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{bae2853872554245dbcb159db449b23a}
+      \strng{fullhash}{bae2853872554245dbcb159db449b23a}
+      \strng{fullhashraw}{bae2853872554245dbcb159db449b23a}
+      \strng{bibnamehash}{bae2853872554245dbcb159db449b23a}
+      \strng{authorbibnamehash}{bae2853872554245dbcb159db449b23a}
+      \strng{authornamehash}{bae2853872554245dbcb159db449b23a}
+      \strng{authorfullhash}{bae2853872554245dbcb159db449b23a}
+      \strng{authorfullhashraw}{bae2853872554245dbcb159db449b23a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Network and Service Management}
+      \field{title}{TRADE-5G: A blockchain-based transparent and secure resource exchange for 5G network slicing}
+      \field{year}{2025}
+    \endentry
+    \entry{ayepahmensah2023blockchain}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=12ce69b598e425323ce16d307894f36f}{%
+           family={Ayepah-Mensah},
+           familyi={A\bibinithyphendelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{ea5ee6917bf1a55f6d845fea71f3a502}
+      \strng{fullhash}{ea5ee6917bf1a55f6d845fea71f3a502}
+      \strng{fullhashraw}{ea5ee6917bf1a55f6d845fea71f3a502}
+      \strng{bibnamehash}{ea5ee6917bf1a55f6d845fea71f3a502}
+      \strng{authorbibnamehash}{ea5ee6917bf1a55f6d845fea71f3a502}
+      \strng{authornamehash}{ea5ee6917bf1a55f6d845fea71f3a502}
+      \strng{authorfullhash}{ea5ee6917bf1a55f6d845fea71f3a502}
+      \strng{authorfullhashraw}{ea5ee6917bf1a55f6d845fea71f3a502}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{Blockchain-Enabled Federated Learning-Based Resource Allocation and Trading for Network Slicing in 5G}
+      \field{year}{2023}
+    \endentry
+    \entry{sun2023competitive}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=ef6572e4cd58bb39a3f4e82fc64fe9f0}{%
+           family={Sun},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{cfc984803e035359e387feb5e39d7c5c}
+      \strng{fullhash}{cfc984803e035359e387feb5e39d7c5c}
+      \strng{fullhashraw}{cfc984803e035359e387feb5e39d7c5c}
+      \strng{bibnamehash}{cfc984803e035359e387feb5e39d7c5c}
+      \strng{authorbibnamehash}{cfc984803e035359e387feb5e39d7c5c}
+      \strng{authornamehash}{cfc984803e035359e387feb5e39d7c5c}
+      \strng{authorfullhash}{cfc984803e035359e387feb5e39d7c5c}
+      \strng{authorfullhashraw}{cfc984803e035359e387feb5e39d7c5c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Network and Service Management}
+      \field{title}{Competitive Pricing for Resource Trading in Sliced Mobile Networks: A Multi-Agent Reinforcement Learning Approach}
+      \field{year}{2023}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

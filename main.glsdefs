@@ -1,0 +1,4200 @@
+\glsdefs@newdocentry{1g}%
+{%
+name={\acronymfont {\glsentryshort {1g}}},%
+sort={1G},%
+type={acronym},%
+first={1G},%
+firstplural={1Gs},%
+text={1G},%
+plural={1Gs},%
+description={First Generation},%
+descriptionplural={First Generation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={First Generation},%
+longplural={First Generations},%
+short={1G},%
+shortplural={1Gs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{2g}%
+{%
+name={\acronymfont {\glsentryshort {2g}}},%
+sort={2G},%
+type={acronym},%
+first={2G},%
+firstplural={2Gs},%
+text={2G},%
+plural={2Gs},%
+description={Second Generation},%
+descriptionplural={Second Generation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Second Generation},%
+longplural={Second Generations},%
+short={2G},%
+shortplural={2Gs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{3g}%
+{%
+name={\acronymfont {\glsentryshort {3g}}},%
+sort={3G},%
+type={acronym},%
+first={3G},%
+firstplural={3Gs},%
+text={3G},%
+plural={3Gs},%
+description={Third Generation},%
+descriptionplural={Third Generation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Third Generation},%
+longplural={Third Generations},%
+short={3G},%
+shortplural={3Gs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{4g}%
+{%
+name={\acronymfont {\glsentryshort {4g}}},%
+sort={4G},%
+type={acronym},%
+first={4G},%
+firstplural={4Gs},%
+text={4G},%
+plural={4Gs},%
+description={Fourth Generation},%
+descriptionplural={Fourth Generation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Fourth Generation},%
+longplural={Fourth Generations},%
+short={4G},%
+shortplural={4Gs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{5g}%
+{%
+name={\acronymfont {\glsentryshort {5g}}},%
+sort={5G},%
+type={acronym},%
+first={5G},%
+firstplural={5Gs},%
+text={5G},%
+plural={5Gs},%
+description={Fifth Generation},%
+descriptionplural={Fifth Generation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Fifth Generation},%
+longplural={Fifth Generations},%
+short={5G},%
+shortplural={5Gs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{5gc}%
+{%
+name={\acronymfont {\glsentryshort {5gc}}},%
+sort={5GC},%
+type={acronym},%
+first={5GC},%
+firstplural={5GCs},%
+text={5GC},%
+plural={5GCs},%
+description={5G Core Network},%
+descriptionplural={5G Core Network},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={5G Core Network},%
+longplural={5G Core Networks},%
+short={5GC},%
+shortplural={5GCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{6g}%
+{%
+name={\acronymfont {\glsentryshort {6g}}},%
+sort={6G},%
+type={acronym},%
+first={6G},%
+firstplural={6Gs},%
+text={6G},%
+plural={6Gs},%
+description={Sixth Generation},%
+descriptionplural={Sixth Generation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Sixth Generation},%
+longplural={Sixth Generations},%
+short={6G},%
+shortplural={6Gs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{a3c}%
+{%
+name={\acronymfont {\glsentryshort {a3c}}},%
+sort={A3C},%
+type={acronym},%
+first={A3C},%
+firstplural={A3Cs},%
+text={A3C},%
+plural={A3Cs},%
+description={Asynchronous Advantage Actor-Critic},%
+descriptionplural={Asynchronous Advantage Actor-Critic},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Asynchronous Advantage Actor-Critic},%
+longplural={Asynchronous Advantage Actor-Critics},%
+short={A3C},%
+shortplural={A3Cs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ai}%
+{%
+name={\acronymfont {\glsentryshort {ai}}},%
+sort={AI},%
+type={acronym},%
+first={AI},%
+firstplural={AIs},%
+text={AI},%
+plural={AIs},%
+description={Artificial Intelligence},%
+descriptionplural={Artificial Intelligence},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Artificial Intelligence},%
+longplural={Artificial Intelligences},%
+short={AI},%
+shortplural={AIs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{amf}%
+{%
+name={\acronymfont {\glsentryshort {amf}}},%
+sort={AMF},%
+type={acronym},%
+first={AMF},%
+firstplural={AMFs},%
+text={AMF},%
+plural={AMFs},%
+description={Access and Mobility Management Function},%
+descriptionplural={Access and Mobility Management Function},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Access and Mobility Management Function},%
+longplural={Access and Mobility Management Functions},%
+short={AMF},%
+shortplural={AMFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ann}%
+{%
+name={\acronymfont {\glsentryshort {ann}}},%
+sort={ANN},%
+type={acronym},%
+first={ANN},%
+firstplural={ANNs},%
+text={ANN},%
+plural={ANNs},%
+description={Artificial Neural Network},%
+descriptionplural={Artificial Neural Network},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Artificial Neural Network},%
+longplural={Artificial Neural Networks},%
+short={ANN},%
+shortplural={ANNs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{api}%
+{%
+name={\acronymfont {\glsentryshort {api}}},%
+sort={API},%
+type={acronym},%
+first={API},%
+firstplural={APIs},%
+text={API},%
+plural={APIs},%
+description={Application Programming Interface},%
+descriptionplural={Application Programming Interface},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Application Programming Interface},%
+longplural={Application Programming Interfaces},%
+short={API},%
+shortplural={APIs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ar}%
+{%
+name={\acronymfont {\glsentryshort {ar}}},%
+sort={AR},%
+type={acronym},%
+first={AR},%
+firstplural={ARs},%
+text={AR},%
+plural={ARs},%
+description={Augmented Reality},%
+descriptionplural={Augmented Reality},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Augmented Reality},%
+longplural={Augmented Realitys},%
+short={AR},%
+shortplural={ARs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{arq}%
+{%
+name={\acronymfont {\glsentryshort {arq}}},%
+sort={ARQ},%
+type={acronym},%
+first={ARQ},%
+firstplural={ARQs},%
+text={ARQ},%
+plural={ARQs},%
+description={Automatic Repeat Request},%
+descriptionplural={Automatic Repeat Request},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Automatic Repeat Request},%
+longplural={Automatic Repeat Requests},%
+short={ARQ},%
+shortplural={ARQs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ausf}%
+{%
+name={\acronymfont {\glsentryshort {ausf}}},%
+sort={AUSF},%
+type={acronym},%
+first={AUSF},%
+firstplural={AUSFs},%
+text={AUSF},%
+plural={AUSFs},%
+description={Authentication Server Function},%
+descriptionplural={Authentication Server Function},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Authentication Server Function},%
+longplural={Authentication Server Functions},%
+short={AUSF},%
+shortplural={AUSFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{bft}%
+{%
+name={\acronymfont {\glsentryshort {bft}}},%
+sort={BFT},%
+type={acronym},%
+first={BFT},%
+firstplural={BFTs},%
+text={BFT},%
+plural={BFTs},%
+description={Byzantine Fault Tolerance},%
+descriptionplural={Byzantine Fault Tolerance},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Byzantine Fault Tolerance},%
+longplural={Byzantine Fault Tolerances},%
+short={BFT},%
+shortplural={BFTs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{cce}%
+{%
+name={\acronymfont {\glsentryshort {cce}}},%
+sort={CCE},%
+type={acronym},%
+first={CCE},%
+firstplural={CCEs},%
+text={CCE},%
+plural={CCEs},%
+description={Control Channel Element},%
+descriptionplural={Control Channel Element},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Control Channel Element},%
+longplural={Control Channel Elements},%
+short={CCE},%
+shortplural={CCEs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{cn}%
+{%
+name={\acronymfont {\glsentryshort {cn}}},%
+sort={CN},%
+type={acronym},%
+first={CN},%
+firstplural={CNs},%
+text={CN},%
+plural={CNs},%
+description={Core Network},%
+descriptionplural={Core Network},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Core Network},%
+longplural={Core Networks},%
+short={CN},%
+shortplural={CNs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{cp}%
+{%
+name={\acronymfont {\glsentryshort {cp}}},%
+sort={CP},%
+type={acronym},%
+first={CP},%
+firstplural={CPs},%
+text={CP},%
+plural={CPs},%
+description={Control Plane},%
+descriptionplural={Control Plane},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Control Plane},%
+longplural={Control Planes},%
+short={CP},%
+shortplural={CPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{cpu}%
+{%
+name={\acronymfont {\glsentryshort {cpu}}},%
+sort={CPU},%
+type={acronym},%
+first={CPU},%
+firstplural={CPUs},%
+text={CPU},%
+plural={CPUs},%
+description={Central Processing Unit},%
+descriptionplural={Central Processing Unit},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Central Processing Unit},%
+longplural={Central Processing Units},%
+short={CPU},%
+shortplural={CPUs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{crud}%
+{%
+name={\acronymfont {\glsentryshort {crud}}},%
+sort={CRUD},%
+type={acronym},%
+first={CRUD},%
+firstplural={CRUDs},%
+text={CRUD},%
+plural={CRUDs},%
+description={Create, Read, Update, Delete},%
+descriptionplural={Create, Read, Update, Delete},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Create, Read, Update, Delete},%
+longplural={Create, Read, Update, Deletes},%
+short={CRUD},%
+shortplural={CRUDs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{cu}%
+{%
+name={\acronymfont {\glsentryshort {cu}}},%
+sort={CU},%
+type={acronym},%
+first={CU},%
+firstplural={CUs},%
+text={CU},%
+plural={CUs},%
+description={Centralized Unit},%
+descriptionplural={Centralized Unit},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Centralized Unit},%
+longplural={Centralized Units},%
+short={CU},%
+shortplural={CUs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{cups}%
+{%
+name={\acronymfont {\glsentryshort {cups}}},%
+sort={CUPS},%
+type={acronym},%
+first={CUPS},%
+firstplural={CUPSs},%
+text={CUPS},%
+plural={CUPSs},%
+description={Control and User Plane Separation},%
+descriptionplural={Control and User Plane Separation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Control and User Plane Separation},%
+longplural={Control and User Plane Separations},%
+short={CUPS},%
+shortplural={CUPSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{dcq}%
+{%
+name={\acronymfont {\glsentryshort {dcq}}},%
+sort={DCQ},%
+type={acronym},%
+first={DCQ},%
+firstplural={DCQs},%
+text={DCQ},%
+plural={DCQs},%
+description={Demand Clustering and Queuing},%
+descriptionplural={Demand Clustering and Queuing},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Demand Clustering and Queuing},%
+longplural={Demand Clustering and Queuings},%
+short={DCQ},%
+shortplural={DCQs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ddpg}%
+{%
+name={\acronymfont {\glsentryshort {ddpg}}},%
+sort={DDPG},%
+type={acronym},%
+first={DDPG},%
+firstplural={DDPGs},%
+text={DDPG},%
+plural={DDPGs},%
+description={Deep Deterministic Policy Gradient},%
+descriptionplural={Deep Deterministic Policy Gradient},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Deep Deterministic Policy Gradient},%
+longplural={Deep Deterministic Policy Gradients},%
+short={DDPG},%
+shortplural={DDPGs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{dhcp}%
+{%
+name={\acronymfont {\glsentryshort {dhcp}}},%
+sort={DHCP},%
+type={acronym},%
+first={DHCP},%
+firstplural={DHCPs},%
+text={DHCP},%
+plural={DHCPs},%
+description={Dynamic Host Configuration Protocol},%
+descriptionplural={Dynamic Host Configuration Protocol},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Dynamic Host Configuration Protocol},%
+longplural={Dynamic Host Configuration Protocols},%
+short={DHCP},%
+shortplural={DHCPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{dnn}%
+{%
+name={\acronymfont {\glsentryshort {dnn}}},%
+sort={DNN},%
+type={acronym},%
+first={DNN},%
+firstplural={DNNs},%
+text={DNN},%
+plural={DNNs},%
+description={Deep Neural Network},%
+descriptionplural={Deep Neural Network},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Deep Neural Network},%
+longplural={Deep Neural Networks},%
+short={DNN},%
+shortplural={DNNs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{dql}%
+{%
+name={\acronymfont {\glsentryshort {dql}}},%
+sort={DQL},%
+type={acronym},%
+first={DQL},%
+firstplural={DQLs},%
+text={DQL},%
+plural={DQLs},%
+description={Deep Q-Learning},%
+descriptionplural={Deep Q-Learning},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Deep Q-Learning},%
+longplural={Deep Q-Learnings},%
+short={DQL},%
+shortplural={DQLs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{dqn}%
+{%
+name={\acronymfont {\glsentryshort {dqn}}},%
+sort={DQN},%
+type={acronym},%
+first={DQN},%
+firstplural={DQNs},%
+text={DQN},%
+plural={DQNs},%
+description={Deep Q-Network},%
+descriptionplural={Deep Q-Network},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Deep Q-Network},%
+longplural={Deep Q-Networks},%
+short={DQN},%
+shortplural={DQNs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{drl}%
+{%
+name={\acronymfont {\glsentryshort {drl}}},%
+sort={DRL},%
+type={acronym},%
+first={DRL},%
+firstplural={DRLs},%
+text={DRL},%
+plural={DRLs},%
+description={Deep Reinforcement Learning},%
+descriptionplural={Deep Reinforcement Learning},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Deep Reinforcement Learning},%
+longplural={Deep Reinforcement Learnings},%
+short={DRL},%
+shortplural={DRLs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{dsims}%
+{%
+name={\acronymfont {\glsentryshort {dsims}}},%
+sort={D-SIMS},%
+type={acronym},%
+first={D-SIMS},%
+firstplural={D-SIMSs},%
+text={D-SIMS},%
+plural={D-SIMSs},%
+description={Dual Slice Isolation and Management System},%
+descriptionplural={Dual Slice Isolation and Management System},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Dual Slice Isolation and Management System},%
+longplural={Dual Slice Isolation and Management Systems},%
+short={D-SIMS},%
+shortplural={D-SIMSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{du}%
+{%
+name={\acronymfont {\glsentryshort {du}}},%
+sort={DU},%
+type={acronym},%
+first={DU},%
+firstplural={DUs},%
+text={DU},%
+plural={DUs},%
+description={Distributed Unit},%
+descriptionplural={Distributed Unit},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Distributed Unit},%
+longplural={Distributed Units},%
+short={DU},%
+shortplural={DUs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{embb}%
+{%
+name={\acronymfont {\glsentryshort {embb}}},%
+sort={eMBB},%
+type={acronym},%
+first={eMBB},%
+firstplural={eMBBs},%
+text={eMBB},%
+plural={eMBBs},%
+description={Enhanced Mobile Broadband},%
+descriptionplural={Enhanced Mobile Broadband},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Enhanced Mobile Broadband},%
+longplural={Enhanced Mobile Broadbands},%
+short={eMBB},%
+shortplural={eMBBs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{e2e}%
+{%
+name={\acronymfont {\glsentryshort {e2e}}},%
+sort={E2E},%
+type={acronym},%
+first={E2E},%
+firstplural={E2Es},%
+text={E2E},%
+plural={E2Es},%
+description={End-to-End},%
+descriptionplural={End-to-End},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={End-to-End},%
+longplural={End-to-Ends},%
+short={E2E},%
+shortplural={E2Es},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{epc}%
+{%
+name={\acronymfont {\glsentryshort {epc}}},%
+sort={EPC},%
+type={acronym},%
+first={EPC},%
+firstplural={EPCs},%
+text={EPC},%
+plural={EPCs},%
+description={Evolved Packet Core},%
+descriptionplural={Evolved Packet Core},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Evolved Packet Core},%
+longplural={Evolved Packet Cores},%
+short={EPC},%
+shortplural={EPCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{fbmc}%
+{%
+name={\acronymfont {\glsentryshort {fbmc}}},%
+sort={FBMC},%
+type={acronym},%
+first={FBMC},%
+firstplural={FBMCs},%
+text={FBMC},%
+plural={FBMCs},%
+description={Filter Bank Multi-Carrier},%
+descriptionplural={Filter Bank Multi-Carrier},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Filter Bank Multi-Carrier},%
+longplural={Filter Bank Multi-Carriers},%
+short={FBMC},%
+shortplural={FBMCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{fec}%
+{%
+name={\acronymfont {\glsentryshort {fec}}},%
+sort={FEC},%
+type={acronym},%
+first={FEC},%
+firstplural={FECs},%
+text={FEC},%
+plural={FECs},%
+description={Forward Error Correction},%
+descriptionplural={Forward Error Correction},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Forward Error Correction},%
+longplural={Forward Error Corrections},%
+short={FEC},%
+shortplural={FECs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{fr1}%
+{%
+name={\acronymfont {\glsentryshort {fr1}}},%
+sort={FR1},%
+type={acronym},%
+first={FR1},%
+firstplural={FR1s},%
+text={FR1},%
+plural={FR1s},%
+description={Frequency Range 1 (below 6 GHz)},%
+descriptionplural={Frequency Range 1 (below 6 GHz)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Frequency Range 1 (below 6 GHz)},%
+longplural={Frequency Range 1 (below 6 GHz)s},%
+short={FR1},%
+shortplural={FR1s},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{fr2}%
+{%
+name={\acronymfont {\glsentryshort {fr2}}},%
+sort={FR2},%
+type={acronym},%
+first={FR2},%
+firstplural={FR2s},%
+text={FR2},%
+plural={FR2s},%
+description={Frequency Range 2 (mmWave)},%
+descriptionplural={Frequency Range 2 (mmWave)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Frequency Range 2 (mmWave)},%
+longplural={Frequency Range 2 (mmWave)s},%
+short={FR2},%
+shortplural={FR2s},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{gan}%
+{%
+name={\acronymfont {\glsentryshort {gan}}},%
+sort={GAN},%
+type={acronym},%
+first={GAN},%
+firstplural={GANs},%
+text={GAN},%
+plural={GANs},%
+description={Generative Adversarial Network},%
+descriptionplural={Generative Adversarial Network},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Generative Adversarial Network},%
+longplural={Generative Adversarial Networks},%
+short={GAN},%
+shortplural={GANs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{gnb}%
+{%
+name={\acronymfont {\glsentryshort {gnb}}},%
+sort={gNB},%
+type={acronym},%
+first={gNB},%
+firstplural={gNBs},%
+text={gNB},%
+plural={gNBs},%
+description={Next-Generation Node B},%
+descriptionplural={Next-Generation Node B},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Next-Generation Node B},%
+longplural={Next-Generation Node Bs},%
+short={gNB},%
+shortplural={gNBs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{gsm}%
+{%
+name={\acronymfont {\glsentryshort {gsm}}},%
+sort={GSM},%
+type={acronym},%
+first={GSM},%
+firstplural={GSMs},%
+text={GSM},%
+plural={GSMs},%
+description={Global System for Mobile Communications},%
+descriptionplural={Global System for Mobile Communications},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Global System for Mobile Communications},%
+longplural={Global System for Mobile Communicationss},%
+short={GSM},%
+shortplural={GSMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{harq}%
+{%
+name={\acronymfont {\glsentryshort {harq}}},%
+sort={HARQ},%
+type={acronym},%
+first={HARQ},%
+firstplural={HARQs},%
+text={HARQ},%
+plural={HARQs},%
+description={Hybrid Automatic Repeat Request},%
+descriptionplural={Hybrid Automatic Repeat Request},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Hybrid Automatic Repeat Request},%
+longplural={Hybrid Automatic Repeat Requests},%
+short={HARQ},%
+shortplural={HARQs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{hdfins}%
+{%
+name={\acronymfont {\glsentryshort {hdfins}}},%
+sort={HDFLNS},%
+type={acronym},%
+first={HDFLNS},%
+firstplural={HDFLNSs},%
+text={HDFLNS},%
+plural={HDFLNSs},%
+description={Hybrid Decentralized Federated Learning Network Slicing},%
+descriptionplural={Hybrid Decentralized Federated Learning Network Slicing},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Hybrid Decentralized Federated Learning Network Slicing},%
+longplural={Hybrid Decentralized Federated Learning Network Slicings},%
+short={HDFLNS},%
+shortplural={HDFLNSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{http}%
+{%
+name={\acronymfont {\glsentryshort {http}}},%
+sort={HTTP},%
+type={acronym},%
+first={HTTP},%
+firstplural={HTTPs},%
+text={HTTP},%
+plural={HTTPs},%
+description={Hypertext Transfer Protocol},%
+descriptionplural={Hypertext Transfer Protocol},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Hypertext Transfer Protocol},%
+longplural={Hypertext Transfer Protocols},%
+short={HTTP},%
+shortplural={HTTPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ini}%
+{%
+name={\acronymfont {\glsentryshort {ini}}},%
+sort={INI},%
+type={acronym},%
+first={INI},%
+firstplural={INIs},%
+text={INI},%
+plural={INIs},%
+description={Inter-Numerology Interference},%
+descriptionplural={Inter-Numerology Interference},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Inter-Numerology Interference},%
+longplural={Inter-Numerology Interferences},%
+short={INI},%
+shortplural={INIs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{inp}%
+{%
+name={\acronymfont {\glsentryshort {inp}}},%
+sort={InP},%
+type={acronym},%
+first={InP},%
+firstplural={InPs},%
+text={InP},%
+plural={InPs},%
+description={Infrastructure Provider},%
+descriptionplural={Infrastructure Provider},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Infrastructure Provider},%
+longplural={Infrastructure Providers},%
+short={InP},%
+shortplural={InPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{iot}%
+{%
+name={\acronymfont {\glsentryshort {iot}}},%
+sort={IoT},%
+type={acronym},%
+first={IoT},%
+firstplural={IoTs},%
+text={IoT},%
+plural={IoTs},%
+description={Internet of Things},%
+descriptionplural={Internet of Things},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Internet of Things},%
+longplural={Internet of Thingss},%
+short={IoT},%
+shortplural={IoTs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ip}%
+{%
+name={\acronymfont {\glsentryshort {ip}}},%
+sort={IP},%
+type={acronym},%
+first={IP},%
+firstplural={IPs},%
+text={IP},%
+plural={IPs},%
+description={Internet Protocol},%
+descriptionplural={Internet Protocol},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Internet Protocol},%
+longplural={Internet Protocols},%
+short={IP},%
+shortplural={IPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{it}%
+{%
+name={\acronymfont {\glsentryshort {it}}},%
+sort={IT},%
+type={acronym},%
+first={IT},%
+firstplural={ITs},%
+text={IT},%
+plural={ITs},%
+description={Information Technology},%
+descriptionplural={Information Technology},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Information Technology},%
+longplural={Information Technologys},%
+short={IT},%
+shortplural={ITs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{itu}%
+{%
+name={\acronymfont {\glsentryshort {itu}}},%
+sort={ITU},%
+type={acronym},%
+first={ITU},%
+firstplural={ITUs},%
+text={ITU},%
+plural={ITUs},%
+description={International Telecommunication Union},%
+descriptionplural={International Telecommunication Union},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={International Telecommunication Union},%
+longplural={International Telecommunication Unions},%
+short={ITU},%
+shortplural={ITUs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{kpi}%
+{%
+name={\acronymfont {\glsentryshort {kpi}}},%
+sort={KPI},%
+type={acronym},%
+first={KPI},%
+firstplural={KPIs},%
+text={KPI},%
+plural={KPIs},%
+description={Key Performance Indicator},%
+descriptionplural={Key Performance Indicator},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Key Performance Indicator},%
+longplural={Key Performance Indicators},%
+short={KPI},%
+shortplural={KPIs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{linp}%
+{%
+name={\acronymfont {\glsentryshort {linp}}},%
+sort={LINP},%
+type={acronym},%
+first={LINP},%
+firstplural={LINPs},%
+text={LINP},%
+plural={LINPs},%
+description={Logical Isolated Network Partitions},%
+descriptionplural={Logical Isolated Network Partitions},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Logical Isolated Network Partitions},%
+longplural={Logical Isolated Network Partitionss},%
+short={LINP},%
+shortplural={LINPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{llm}%
+{%
+name={\acronymfont {\glsentryshort {llm}}},%
+sort={LLM},%
+type={acronym},%
+first={LLM},%
+firstplural={LLMs},%
+text={LLM},%
+plural={LLMs},%
+description={Large Language Model},%
+descriptionplural={Large Language Model},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Large Language Model},%
+longplural={Large Language Models},%
+short={LLM},%
+shortplural={LLMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{los}%
+{%
+name={\acronymfont {\glsentryshort {los}}},%
+sort={LOS},%
+type={acronym},%
+first={LOS},%
+firstplural={LOSs},%
+text={LOS},%
+plural={LOSs},%
+description={Line of Sight},%
+descriptionplural={Line of Sight},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Line of Sight},%
+longplural={Line of Sights},%
+short={LOS},%
+shortplural={LOSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{lstm}%
+{%
+name={\acronymfont {\glsentryshort {lstm}}},%
+sort={LSTM},%
+type={acronym},%
+first={LSTM},%
+firstplural={LSTMs},%
+text={LSTM},%
+plural={LSTMs},%
+description={Long Short-Term Memory},%
+descriptionplural={Long Short-Term Memory},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Long Short-Term Memory},%
+longplural={Long Short-Term Memorys},%
+short={LSTM},%
+shortplural={LSTMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{lte}%
+{%
+name={\acronymfont {\glsentryshort {lte}}},%
+sort={LTE},%
+type={acronym},%
+first={LTE},%
+firstplural={LTEs},%
+text={LTE},%
+plural={LTEs},%
+description={Long Term Evolution},%
+descriptionplural={Long Term Evolution},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Long Term Evolution},%
+longplural={Long Term Evolutions},%
+short={LTE},%
+shortplural={LTEs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{mac}%
+{%
+name={\acronymfont {\glsentryshort {mac}}},%
+sort={MAC},%
+type={acronym},%
+first={MAC},%
+firstplural={MACs},%
+text={MAC},%
+plural={MACs},%
+description={Medium Access Control},%
+descriptionplural={Medium Access Control},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Medium Access Control},%
+longplural={Medium Access Controls},%
+short={MAC},%
+shortplural={MACs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{madqn}%
+{%
+name={\acronymfont {\glsentryshort {madqn}}},%
+sort={MADQN},%
+type={acronym},%
+first={MADQN},%
+firstplural={MADQNs},%
+text={MADQN},%
+plural={MADQNs},%
+description={Multi-Agent Deep Q-Network},%
+descriptionplural={Multi-Agent Deep Q-Network},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Multi-Agent Deep Q-Network},%
+longplural={Multi-Agent Deep Q-Networks},%
+short={MADQN},%
+shortplural={MADQNs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{mano}%
+{%
+name={\acronymfont {\glsentryshort {mano}}},%
+sort={MANO},%
+type={acronym},%
+first={MANO},%
+firstplural={MANOs},%
+text={MANO},%
+plural={MANOs},%
+description={Management and Orchestration},%
+descriptionplural={Management and Orchestration},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Management and Orchestration},%
+longplural={Management and Orchestrations},%
+short={MANO},%
+shortplural={MANOs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{mar}%
+{%
+name={\acronymfont {\glsentryshort {mar}}},%
+sort={MAR},%
+type={acronym},%
+first={MAR},%
+firstplural={MARs},%
+text={MAR},%
+plural={MARs},%
+description={Multi-Agent Reinforcement},%
+descriptionplural={Multi-Agent Reinforcement},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Multi-Agent Reinforcement},%
+longplural={Multi-Agent Reinforcements},%
+short={MAR},%
+shortplural={MARs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{marl}%
+{%
+name={\acronymfont {\glsentryshort {marl}}},%
+sort={MARL},%
+type={acronym},%
+first={MARL},%
+firstplural={MARLs},%
+text={MARL},%
+plural={MARLs},%
+description={Multi-Agent Reinforcement Learning},%
+descriptionplural={Multi-Agent Reinforcement Learning},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Multi-Agent Reinforcement Learning},%
+longplural={Multi-Agent Reinforcement Learnings},%
+short={MARL},%
+shortplural={MARLs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{mdp}%
+{%
+name={\acronymfont {\glsentryshort {mdp}}},%
+sort={MDP},%
+type={acronym},%
+first={MDP},%
+firstplural={MDPs},%
+text={MDP},%
+plural={MDPs},%
+description={Markov Decision Process},%
+descriptionplural={Markov Decision Process},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Markov Decision Process},%
+longplural={Markov Decision Processs},%
+short={MDP},%
+shortplural={MDPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{mec}%
+{%
+name={\acronymfont {\glsentryshort {mec}}},%
+sort={MEC},%
+type={acronym},%
+first={MEC},%
+firstplural={MECs},%
+text={MEC},%
+plural={MECs},%
+description={Mobile Edge Computing},%
+descriptionplural={Mobile Edge Computing},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Mobile Edge Computing},%
+longplural={Mobile Edge Computings},%
+short={MEC},%
+shortplural={MECs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{mimo}%
+{%
+name={\acronymfont {\glsentryshort {mimo}}},%
+sort={MIMO},%
+type={acronym},%
+first={MIMO},%
+firstplural={MIMOs},%
+text={MIMO},%
+plural={MIMOs},%
+description={Multiple-Input Multiple-Output},%
+descriptionplural={Multiple-Input Multiple-Output},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Multiple-Input Multiple-Output},%
+longplural={Multiple-Input Multiple-Outputs},%
+short={MIMO},%
+shortplural={MIMOs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{minlp}%
+{%
+name={\acronymfont {\glsentryshort {minlp}}},%
+sort={MINLP},%
+type={acronym},%
+first={MINLP},%
+firstplural={MINLPs},%
+text={MINLP},%
+plural={MINLPs},%
+description={Mixed Integer Non-Linear Program},%
+descriptionplural={Mixed Integer Non-Linear Program},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Mixed Integer Non-Linear Program},%
+longplural={Mixed Integer Non-Linear Programs},%
+short={MINLP},%
+shortplural={MINLPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ml}%
+{%
+name={\acronymfont {\glsentryshort {ml}}},%
+sort={ML},%
+type={acronym},%
+first={ML},%
+firstplural={MLs},%
+text={ML},%
+plural={MLs},%
+description={Machine Learning},%
+descriptionplural={Machine Learning},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Machine Learning},%
+longplural={Machine Learnings},%
+short={ML},%
+shortplural={MLs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{mle}%
+{%
+name={\acronymfont {\glsentryshort {mle}}},%
+sort={MLE},%
+type={acronym},%
+first={MLE},%
+firstplural={MLEs},%
+text={MLE},%
+plural={MLEs},%
+description={Maximum Likelihood Estimation},%
+descriptionplural={Maximum Likelihood Estimation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Maximum Likelihood Estimation},%
+longplural={Maximum Likelihood Estimations},%
+short={MLE},%
+shortplural={MLEs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{mmtc}%
+{%
+name={\acronymfont {\glsentryshort {mmtc}}},%
+sort={mMTC},%
+type={acronym},%
+first={mMTC},%
+firstplural={mMTCs},%
+text={mMTC},%
+plural={mMTCs},%
+description={Massive Machine-Type Communications},%
+descriptionplural={Massive Machine-Type Communications},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Massive Machine-Type Communications},%
+longplural={Massive Machine-Type Communicationss},%
+short={mMTC},%
+shortplural={mMTCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{mme}%
+{%
+name={\acronymfont {\glsentryshort {mme}}},%
+sort={MME},%
+type={acronym},%
+first={MME},%
+firstplural={MMEs},%
+text={MME},%
+plural={MMEs},%
+description={Mobility Management Entity},%
+descriptionplural={Mobility Management Entity},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Mobility Management Entity},%
+longplural={Mobility Management Entitys},%
+short={MME},%
+shortplural={MMEs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{mmwave}%
+{%
+name={\acronymfont {\glsentryshort {mmwave}}},%
+sort={mmWave},%
+type={acronym},%
+first={mmWave},%
+firstplural={mmWaves},%
+text={mmWave},%
+plural={mmWaves},%
+description={millimeter wave},%
+descriptionplural={millimeter wave},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={millimeter wave},%
+longplural={millimeter waves},%
+short={mmWave},%
+shortplural={mmWaves},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{msrr}%
+{%
+name={\acronymfont {\glsentryshort {msrr}}},%
+sort={MSRR},%
+type={acronym},%
+first={MSRR},%
+firstplural={MSRRs},%
+text={MSRR},%
+plural={MSRRs},%
+description={Master Slice Reservation Strategy},%
+descriptionplural={Master Slice Reservation Strategy},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Master Slice Reservation Strategy},%
+longplural={Master Slice Reservation Strategys},%
+short={MSRR},%
+shortplural={MSRRs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{mvno}%
+{%
+name={\acronymfont {\glsentryshort {mvno}}},%
+sort={MVNO},%
+type={acronym},%
+first={MVNO},%
+firstplural={MVNOs},%
+text={MVNO},%
+plural={MVNOs},%
+description={Mobile Virtual Network Operator},%
+descriptionplural={Mobile Virtual Network Operator},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Mobile Virtual Network Operator},%
+longplural={Mobile Virtual Network Operators},%
+short={MVNO},%
+shortplural={MVNOs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{naas}%
+{%
+name={\acronymfont {\glsentryshort {naas}}},%
+sort={NaaS},%
+type={acronym},%
+first={NaaS},%
+firstplural={NaaSs},%
+text={NaaS},%
+plural={NaaSs},%
+description={Network-as-a-Service},%
+descriptionplural={Network-as-a-Service},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Network-as-a-Service},%
+longplural={Network-as-a-Services},%
+short={NaaS},%
+shortplural={NaaSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{nef}%
+{%
+name={\acronymfont {\glsentryshort {nef}}},%
+sort={NEF},%
+type={acronym},%
+first={NEF},%
+firstplural={NEFs},%
+text={NEF},%
+plural={NEFs},%
+description={Network Exposure Function},%
+descriptionplural={Network Exposure Function},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Network Exposure Function},%
+longplural={Network Exposure Functions},%
+short={NEF},%
+shortplural={NEFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{nf}%
+{%
+name={\acronymfont {\glsentryshort {nf}}},%
+sort={NF},%
+type={acronym},%
+first={NF},%
+firstplural={NFs},%
+text={NF},%
+plural={NFs},%
+description={Network Function},%
+descriptionplural={Network Function},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Network Function},%
+longplural={Network Functions},%
+short={NF},%
+shortplural={NFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{nfv}%
+{%
+name={\acronymfont {\glsentryshort {nfv}}},%
+sort={NFV},%
+type={acronym},%
+first={NFV},%
+firstplural={NFVs},%
+text={NFV},%
+plural={NFVs},%
+description={Network Function Virtualization},%
+descriptionplural={Network Function Virtualization},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Network Function Virtualization},%
+longplural={Network Function Virtualizations},%
+short={NFV},%
+shortplural={NFVs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ng}%
+{%
+name={\acronymfont {\glsentryshort {ng}}},%
+sort={NG},%
+type={acronym},%
+first={NG},%
+firstplural={NGs},%
+text={NG},%
+plural={NGs},%
+description={Next-Generation},%
+descriptionplural={Next-Generation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Next-Generation},%
+longplural={Next-Generations},%
+short={NG},%
+shortplural={NGs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ngc}%
+{%
+name={\acronymfont {\glsentryshort {ngc}}},%
+sort={NGC},%
+type={acronym},%
+first={NGC},%
+firstplural={NGCs},%
+text={NGC},%
+plural={NGCs},%
+description={Next-Generation Core},%
+descriptionplural={Next-Generation Core},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Next-Generation Core},%
+longplural={Next-Generation Cores},%
+short={NGC},%
+shortplural={NGCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ngran}%
+{%
+name={\acronymfont {\glsentryshort {ngran}}},%
+sort={NG-RAN},%
+type={acronym},%
+first={NG-RAN},%
+firstplural={NG-RANs},%
+text={NG-RAN},%
+plural={NG-RANs},%
+description={Next-Generation Radio Access Network},%
+descriptionplural={Next-Generation Radio Access Network},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Next-Generation Radio Access Network},%
+longplural={Next-Generation Radio Access Networks},%
+short={NG-RAN},%
+shortplural={NG-RANs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{nlos}%
+{%
+name={\acronymfont {\glsentryshort {nlos}}},%
+sort={NLOS},%
+type={acronym},%
+first={NLOS},%
+firstplural={NLOSs},%
+text={NLOS},%
+plural={NLOSs},%
+description={Non-Line of Sight},%
+descriptionplural={Non-Line of Sight},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Non-Line of Sight},%
+longplural={Non-Line of Sights},%
+short={NLOS},%
+shortplural={NLOSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{nrf}%
+{%
+name={\acronymfont {\glsentryshort {nrf}}},%
+sort={NRF},%
+type={acronym},%
+first={NRF},%
+firstplural={NRFs},%
+text={NRF},%
+plural={NRFs},%
+description={Network Repository Function},%
+descriptionplural={Network Repository Function},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Network Repository Function},%
+longplural={Network Repository Functions},%
+short={NRF},%
+shortplural={NRFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ns}%
+{%
+name={\acronymfont {\glsentryshort {ns}}},%
+sort={NS},%
+type={acronym},%
+first={NS},%
+firstplural={NSs},%
+text={NS},%
+plural={NSs},%
+description={Network Slicing},%
+descriptionplural={Network Slicing},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Network Slicing},%
+longplural={Network Slicings},%
+short={NS},%
+shortplural={NSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{nsa}%
+{%
+name={\acronymfont {\glsentryshort {nsa}}},%
+sort={NSA},%
+type={acronym},%
+first={NSA},%
+firstplural={NSAs},%
+text={NSA},%
+plural={NSAs},%
+description={Non-Standalone},%
+descriptionplural={Non-Standalone},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Non-Standalone},%
+longplural={Non-Standalones},%
+short={NSA},%
+shortplural={NSAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{nsga}%
+{%
+name={\acronymfont {\glsentryshort {nsga}}},%
+sort={NSGA},%
+type={acronym},%
+first={NSGA},%
+firstplural={NSGAs},%
+text={NSGA},%
+plural={NSGAs},%
+description={Non-dominated Sorting Genetic Algorithm},%
+descriptionplural={Non-dominated Sorting Genetic Algorithm},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Non-dominated Sorting Genetic Algorithm},%
+longplural={Non-dominated Sorting Genetic Algorithms},%
+short={NSGA},%
+shortplural={NSGAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{nsgaii}%
+{%
+name={\acronymfont {\glsentryshort {nsgaii}}},%
+sort={NSGA-II},%
+type={acronym},%
+first={NSGA-II},%
+firstplural={NSGA-IIs},%
+text={NSGA-II},%
+plural={NSGA-IIs},%
+description={Non-dominated Sorting Genetic Algorithm II},%
+descriptionplural={Non-dominated Sorting Genetic Algorithm II},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Non-dominated Sorting Genetic Algorithm II},%
+longplural={Non-dominated Sorting Genetic Algorithm IIs},%
+short={NSGA-II},%
+shortplural={NSGA-IIs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{nsr}%
+{%
+name={\acronymfont {\glsentryshort {nsr}}},%
+sort={NSR},%
+type={acronym},%
+first={NSR},%
+firstplural={NSRs},%
+text={NSR},%
+plural={NSRs},%
+description={Network Slice Request},%
+descriptionplural={Network Slice Request},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Network Slice Request},%
+longplural={Network Slice Requests},%
+short={NSR},%
+shortplural={NSRs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{nssf}%
+{%
+name={\acronymfont {\glsentryshort {nssf}}},%
+sort={NSSF},%
+type={acronym},%
+first={NSSF},%
+firstplural={NSSFs},%
+text={NSSF},%
+plural={NSSFs},%
+description={Network Slice Selection Function},%
+descriptionplural={Network Slice Selection Function},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Network Slice Selection Function},%
+longplural={Network Slice Selection Functions},%
+short={NSSF},%
+shortplural={NSSFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ofdm}%
+{%
+name={\acronymfont {\glsentryshort {ofdm}}},%
+sort={OFDM},%
+type={acronym},%
+first={OFDM},%
+firstplural={OFDMs},%
+text={OFDM},%
+plural={OFDMs},%
+description={Orthogonal Frequency Division Multiplexing},%
+descriptionplural={Orthogonal Frequency Division Multiplexing},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Orthogonal Frequency Division Multiplexing},%
+longplural={Orthogonal Frequency Division Multiplexings},%
+short={OFDM},%
+shortplural={OFDMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{omnetpp}%
+{%
+name={\acronymfont {\glsentryshort {omnetpp}}},%
+sort={OMNeT++},%
+type={acronym},%
+first={OMNeT++},%
+firstplural={OMNeT++s},%
+text={OMNeT++},%
+plural={OMNeT++s},%
+description={Objective Modular Network Testbed in C++},%
+descriptionplural={Objective Modular Network Testbed in C++},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Objective Modular Network Testbed in C++},%
+longplural={Objective Modular Network Testbed in C++s},%
+short={OMNeT++},%
+shortplural={OMNeT++s},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{pcf}%
+{%
+name={\acronymfont {\glsentryshort {pcf}}},%
+sort={PCF},%
+type={acronym},%
+first={PCF},%
+firstplural={PCFs},%
+text={PCF},%
+plural={PCFs},%
+description={Policy Control Function},%
+descriptionplural={Policy Control Function},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Policy Control Function},%
+longplural={Policy Control Functions},%
+short={PCF},%
+shortplural={PCFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{pdcp}%
+{%
+name={\acronymfont {\glsentryshort {pdcp}}},%
+sort={PDCP},%
+type={acronym},%
+first={PDCP},%
+firstplural={PDCPs},%
+text={PDCP},%
+plural={PDCPs},%
+description={Packet Data Convergence Protocol},%
+descriptionplural={Packet Data Convergence Protocol},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Packet Data Convergence Protocol},%
+longplural={Packet Data Convergence Protocols},%
+short={PDCP},%
+shortplural={PDCPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{pedersen}%
+{%
+name={\acronymfont {\glsentryshort {pedersen}}},%
+sort={Pedersen},%
+type={acronym},%
+first={Pedersen},%
+firstplural={Pedersens},%
+text={Pedersen},%
+plural={Pedersens},%
+description={Pedersen commitment},%
+descriptionplural={Pedersen commitment},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Pedersen commitment},%
+longplural={Pedersen commitments},%
+short={Pedersen},%
+shortplural={Pedersens},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{phy}%
+{%
+name={\acronymfont {\glsentryshort {phy}}},%
+sort={PHY},%
+type={acronym},%
+first={PHY},%
+firstplural={PHYs},%
+text={PHY},%
+plural={PHYs},%
+description={Physical Layer},%
+descriptionplural={Physical Layer},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Physical Layer},%
+longplural={Physical Layers},%
+short={PHY},%
+shortplural={PHYs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{pomdp}%
+{%
+name={\acronymfont {\glsentryshort {pomdp}}},%
+sort={POMDP},%
+type={acronym},%
+first={POMDP},%
+firstplural={POMDPs},%
+text={POMDP},%
+plural={POMDPs},%
+description={Partially Observable Markov Decision Process},%
+descriptionplural={Partially Observable Markov Decision Process},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Partially Observable Markov Decision Process},%
+longplural={Partially Observable Markov Decision Processs},%
+short={POMDP},%
+shortplural={POMDPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ppo}%
+{%
+name={\acronymfont {\glsentryshort {ppo}}},%
+sort={PPO},%
+type={acronym},%
+first={PPO},%
+firstplural={PPOs},%
+text={PPO},%
+plural={PPOs},%
+description={Proximal Policy Optimization},%
+descriptionplural={Proximal Policy Optimization},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Proximal Policy Optimization},%
+longplural={Proximal Policy Optimizations},%
+short={PPO},%
+shortplural={PPOs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{prb}%
+{%
+name={\acronymfont {\glsentryshort {prb}}},%
+sort={PRB},%
+type={acronym},%
+first={PRB},%
+firstplural={PRBs},%
+text={PRB},%
+plural={PRBs},%
+description={Physical Resource Block},%
+descriptionplural={Physical Resource Block},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Physical Resource Block},%
+longplural={Physical Resource Blocks},%
+short={PRB},%
+shortplural={PRBs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{prism}%
+{%
+name={\acronymfont {\glsentryshort {prism}}},%
+sort={PRISM},%
+type={acronym},%
+first={PRISM},%
+firstplural={PRISMs},%
+text={PRISM},%
+plural={PRISMs},%
+description={Probabilistic Symbolic Model Checker},%
+descriptionplural={Probabilistic Symbolic Model Checker},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Probabilistic Symbolic Model Checker},%
+longplural={Probabilistic Symbolic Model Checkers},%
+short={PRISM},%
+shortplural={PRISMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{qoe}%
+{%
+name={\acronymfont {\glsentryshort {qoe}}},%
+sort={QoE},%
+type={acronym},%
+first={QoE},%
+firstplural={QoEs},%
+text={QoE},%
+plural={QoEs},%
+description={Quality of Experience},%
+descriptionplural={Quality of Experience},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Quality of Experience},%
+longplural={Quality of Experiences},%
+short={QoE},%
+shortplural={QoEs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{qos}%
+{%
+name={\acronymfont {\glsentryshort {qos}}},%
+sort={QoS},%
+type={acronym},%
+first={QoS},%
+firstplural={QoSs},%
+text={QoS},%
+plural={QoSs},%
+description={Quality of Service},%
+descriptionplural={Quality of Service},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Quality of Service},%
+longplural={Quality of Services},%
+short={QoS},%
+shortplural={QoSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ran}%
+{%
+name={\acronymfont {\glsentryshort {ran}}},%
+sort={RAN},%
+type={acronym},%
+first={RAN},%
+firstplural={RANs},%
+text={RAN},%
+plural={RANs},%
+description={Radio Access Network},%
+descriptionplural={Radio Access Network},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Radio Access Network},%
+longplural={Radio Access Networks},%
+short={RAN},%
+shortplural={RANs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{rest}%
+{%
+name={\acronymfont {\glsentryshort {rest}}},%
+sort={REST},%
+type={acronym},%
+first={REST},%
+firstplural={RESTs},%
+text={REST},%
+plural={RESTs},%
+description={Representational State Transfer},%
+descriptionplural={Representational State Transfer},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Representational State Transfer},%
+longplural={Representational State Transfers},%
+short={REST},%
+shortplural={RESTs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{rf}%
+{%
+name={\acronymfont {\glsentryshort {rf}}},%
+sort={RF},%
+type={acronym},%
+first={RF},%
+firstplural={RFs},%
+text={RF},%
+plural={RFs},%
+description={Radio Frequency},%
+descriptionplural={Radio Frequency},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Radio Frequency},%
+longplural={Radio Frequencys},%
+short={RF},%
+shortplural={RFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{rl}%
+{%
+name={\acronymfont {\glsentryshort {rl}}},%
+sort={RL},%
+type={acronym},%
+first={RL},%
+firstplural={RLs},%
+text={RL},%
+plural={RLs},%
+description={Reinforcement Learning},%
+descriptionplural={Reinforcement Learning},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Reinforcement Learning},%
+longplural={Reinforcement Learnings},%
+short={RL},%
+shortplural={RLs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{rlc}%
+{%
+name={\acronymfont {\glsentryshort {rlc}}},%
+sort={RLC},%
+type={acronym},%
+first={RLC},%
+firstplural={RLCs},%
+text={RLC},%
+plural={RLCs},%
+description={Radio Link Control},%
+descriptionplural={Radio Link Control},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Radio Link Control},%
+longplural={Radio Link Controls},%
+short={RLC},%
+shortplural={RLCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{rlhf}%
+{%
+name={\acronymfont {\glsentryshort {rlhf}}},%
+sort={RLHF},%
+type={acronym},%
+first={RLHF},%
+firstplural={RLHFs},%
+text={RLHF},%
+plural={RLHFs},%
+description={Reinforcement Learning from Human Feedback},%
+descriptionplural={Reinforcement Learning from Human Feedback},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Reinforcement Learning from Human Feedback},%
+longplural={Reinforcement Learning from Human Feedbacks},%
+short={RLHF},%
+shortplural={RLHFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{rmc}%
+{%
+name={\acronymfont {\glsentryshort {rmc}}},%
+sort={RMC},%
+type={acronym},%
+first={RMC},%
+firstplural={RMCs},%
+text={RMC},%
+plural={RMCs},%
+description={Resource Matching Contract},%
+descriptionplural={Resource Matching Contract},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Resource Matching Contract},%
+longplural={Resource Matching Contracts},%
+short={RMC},%
+shortplural={RMCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{rrh}%
+{%
+name={\acronymfont {\glsentryshort {rrh}}},%
+sort={RRH},%
+type={acronym},%
+first={RRH},%
+firstplural={RRHs},%
+text={RRH},%
+plural={RRHs},%
+description={Remote Radio Head},%
+descriptionplural={Remote Radio Head},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Remote Radio Head},%
+longplural={Remote Radio Heads},%
+short={RRH},%
+shortplural={RRHs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{rrc}%
+{%
+name={\acronymfont {\glsentryshort {rrc}}},%
+sort={RRC},%
+type={acronym},%
+first={RRC},%
+firstplural={RRCs},%
+text={RRC},%
+plural={RRCs},%
+description={Radio Resource Control},%
+descriptionplural={Radio Resource Control},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Radio Resource Control},%
+longplural={Radio Resource Controls},%
+short={RRC},%
+shortplural={RRCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{rrm}%
+{%
+name={\acronymfont {\glsentryshort {rrm}}},%
+sort={RRM},%
+type={acronym},%
+first={RRM},%
+firstplural={RRMs},%
+text={RRM},%
+plural={RRMs},%
+description={Radio Resource Management},%
+descriptionplural={Radio Resource Management},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Radio Resource Management},%
+longplural={Radio Resource Managements},%
+short={RRM},%
+shortplural={RRMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ru}%
+{%
+name={\acronymfont {\glsentryshort {ru}}},%
+sort={RU},%
+type={acronym},%
+first={RU},%
+firstplural={RUs},%
+text={RU},%
+plural={RUs},%
+description={Radio Unit},%
+descriptionplural={Radio Unit},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Radio Unit},%
+longplural={Radio Units},%
+short={RU},%
+shortplural={RUs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{sa}%
+{%
+name={\acronymfont {\glsentryshort {sa}}},%
+sort={SA},%
+type={acronym},%
+first={SA},%
+firstplural={SAs},%
+text={SA},%
+plural={SAs},%
+description={Standalone},%
+descriptionplural={Standalone},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Standalone},%
+longplural={Standalones},%
+short={SA},%
+shortplural={SAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{sarsa}%
+{%
+name={\acronymfont {\glsentryshort {sarsa}}},%
+sort={SARSA},%
+type={acronym},%
+first={SARSA},%
+firstplural={SARSAs},%
+text={SARSA},%
+plural={SARSAs},%
+description={State-Action-Reward-State-Action},%
+descriptionplural={State-Action-Reward-State-Action},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={State-Action-Reward-State-Action},%
+longplural={State-Action-Reward-State-Actions},%
+short={SARSA},%
+shortplural={SARSAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{sba}%
+{%
+name={\acronymfont {\glsentryshort {sba}}},%
+sort={SBA},%
+type={acronym},%
+first={SBA},%
+firstplural={SBAs},%
+text={SBA},%
+plural={SBAs},%
+description={Service-Based Architecture},%
+descriptionplural={Service-Based Architecture},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Service-Based Architecture},%
+longplural={Service-Based Architectures},%
+short={SBA},%
+shortplural={SBAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{sbi}%
+{%
+name={\acronymfont {\glsentryshort {sbi}}},%
+sort={SBI},%
+type={acronym},%
+first={SBI},%
+firstplural={SBIs},%
+text={SBI},%
+plural={SBIs},%
+description={Service-Based Interface},%
+descriptionplural={Service-Based Interface},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Service-Based Interface},%
+longplural={Service-Based Interfaces},%
+short={SBI},%
+shortplural={SBIs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{scan}%
+{%
+name={\acronymfont {\glsentryshort {scan}}},%
+sort={SCAN},%
+type={acronym},%
+first={SCAN},%
+firstplural={SCANs},%
+text={SCAN},%
+plural={SCANs},%
+description={Smart Congestion and Admission Control},%
+descriptionplural={Smart Congestion and Admission Control},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Smart Congestion and Admission Control},%
+longplural={Smart Congestion and Admission Controls},%
+short={SCAN},%
+shortplural={SCANs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{scdnn}%
+{%
+name={\acronymfont {\glsentryshort {scdnn}}},%
+sort={SC-DNN},%
+type={acronym},%
+first={SC-DNN},%
+firstplural={SC-DNNs},%
+text={SC-DNN},%
+plural={SC-DNNs},%
+description={Slice Creation using Deep Neural Network},%
+descriptionplural={Slice Creation using Deep Neural Network},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Slice Creation using Deep Neural Network},%
+longplural={Slice Creation using Deep Neural Networks},%
+short={SC-DNN},%
+shortplural={SC-DNNs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{scml}%
+{%
+name={\acronymfont {\glsentryshort {scml}}},%
+sort={SCML},%
+type={acronym},%
+first={SCML},%
+firstplural={SCMLs},%
+text={SCML},%
+plural={SCMLs},%
+description={Slice Creation and Classification Machine Learning},%
+descriptionplural={Slice Creation and Classification Machine Learning},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Slice Creation and Classification Machine Learning},%
+longplural={Slice Creation and Classification Machine Learnings},%
+short={SCML},%
+shortplural={SCMLs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{sdn}%
+{%
+name={\acronymfont {\glsentryshort {sdn}}},%
+sort={SDN},%
+type={acronym},%
+first={SDN},%
+firstplural={SDNs},%
+text={SDN},%
+plural={SDNs},%
+description={Software-Defined Networking},%
+descriptionplural={Software-Defined Networking},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Software-Defined Networking},%
+longplural={Software-Defined Networkings},%
+short={SDN},%
+shortplural={SDNs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{sdran}%
+{%
+name={\acronymfont {\glsentryshort {sdran}}},%
+sort={SD-RAN},%
+type={acronym},%
+first={SD-RAN},%
+firstplural={SD-RANs},%
+text={SD-RAN},%
+plural={SD-RANs},%
+description={Software-Defined Radio Access Network},%
+descriptionplural={Software-Defined Radio Access Network},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Software-Defined Radio Access Network},%
+longplural={Software-Defined Radio Access Networks},%
+short={SD-RAN},%
+shortplural={SD-RANs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{sfc}%
+{%
+name={\acronymfont {\glsentryshort {sfc}}},%
+sort={SFC},%
+type={acronym},%
+first={SFC},%
+firstplural={SFCs},%
+text={SFC},%
+plural={SFCs},%
+description={Service Function Chaining},%
+descriptionplural={Service Function Chaining},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Service Function Chaining},%
+longplural={Service Function Chainings},%
+short={SFC},%
+shortplural={SFCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{sic}%
+{%
+name={\acronymfont {\glsentryshort {sic}}},%
+sort={SIC},%
+type={acronym},%
+first={SIC},%
+firstplural={SICs},%
+text={SIC},%
+plural={SICs},%
+description={Successive Interference Cancellation},%
+descriptionplural={Successive Interference Cancellation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Successive Interference Cancellation},%
+longplural={Successive Interference Cancellations},%
+short={SIC},%
+shortplural={SICs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{sifp}%
+{%
+name={\acronymfont {\glsentryshort {sifp}}},%
+sort={SI-FP},%
+type={acronym},%
+first={SI-FP},%
+firstplural={SI-FPs},%
+text={SI-FP},%
+plural={SI-FPs},%
+description={Slice Isolation using Fuzzy PROMETHEE},%
+descriptionplural={Slice Isolation using Fuzzy PROMETHEE},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Slice Isolation using Fuzzy PROMETHEE},%
+longplural={Slice Isolation using Fuzzy PROMETHEEs},%
+short={SI-FP},%
+shortplural={SI-FPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{sira}%
+{%
+name={\acronymfont {\glsentryshort {sira}}},%
+sort={SIRA},%
+type={acronym},%
+first={SIRA},%
+firstplural={SIRAs},%
+text={SIRA},%
+plural={SIRAs},%
+description={Slice Isolation and Resource Allocation},%
+descriptionplural={Slice Isolation and Resource Allocation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Slice Isolation and Resource Allocation},%
+longplural={Slice Isolation and Resource Allocations},%
+short={SIRA},%
+shortplural={SIRAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{sla}%
+{%
+name={\acronymfont {\glsentryshort {sla}}},%
+sort={SLA},%
+type={acronym},%
+first={SLA},%
+firstplural={SLAs},%
+text={SLA},%
+plural={SLAs},%
+description={Service Level Agreement},%
+descriptionplural={Service Level Agreement},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Service Level Agreement},%
+longplural={Service Level Agreements},%
+short={SLA},%
+shortplural={SLAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{sm4r}%
+{%
+name={\acronymfont {\glsentryshort {sm4r}}},%
+sort={SM-4R},%
+type={acronym},%
+first={SM-4R},%
+firstplural={SM-4Rs},%
+text={SM-4R},%
+plural={SM-4Rs},%
+description={Slice Management for 4R},%
+descriptionplural={Slice Management for 4R},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Slice Management for 4R},%
+longplural={Slice Management for 4Rs},%
+short={SM-4R},%
+shortplural={SM-4Rs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{smart}%
+{%
+name={\acronymfont {\glsentryshort {smart}}},%
+sort={SMART},%
+type={acronym},%
+first={SMART},%
+firstplural={SMARTs},%
+text={SMART},%
+plural={SMARTs},%
+description={Slice Management and Adaptive Resource Transfer},%
+descriptionplural={Slice Management and Adaptive Resource Transfer},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Slice Management and Adaptive Resource Transfer},%
+longplural={Slice Management and Adaptive Resource Transfers},%
+short={SMART},%
+shortplural={SMARTs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{smf}%
+{%
+name={\acronymfont {\glsentryshort {smf}}},%
+sort={SMF},%
+type={acronym},%
+first={SMF},%
+firstplural={SMFs},%
+text={SMF},%
+plural={SMFs},%
+description={Session Management Function},%
+descriptionplural={Session Management Function},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Session Management Function},%
+longplural={Session Management Functions},%
+short={SMF},%
+shortplural={SMFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ssrr}%
+{%
+name={\acronymfont {\glsentryshort {ssrr}}},%
+sort={SSRR},%
+type={acronym},%
+first={SSRR},%
+firstplural={SSRRs},%
+text={SSRR},%
+plural={SSRRs},%
+description={Secondary Slice Reservation Strategy},%
+descriptionplural={Secondary Slice Reservation Strategy},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Secondary Slice Reservation Strategy},%
+longplural={Secondary Slice Reservation Strategys},%
+short={SSRR},%
+shortplural={SSRRs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{stackelberg}%
+{%
+name={\acronymfont {\glsentryshort {stackelberg}}},%
+sort={Stackelberg},%
+type={acronym},%
+first={Stackelberg},%
+firstplural={Stackelbergs},%
+text={Stackelberg},%
+plural={Stackelbergs},%
+description={Stackelberg game},%
+descriptionplural={Stackelberg game},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Stackelberg game},%
+longplural={Stackelberg games},%
+short={Stackelberg},%
+shortplural={Stackelbergs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{sumo}%
+{%
+name={\acronymfont {\glsentryshort {sumo}}},%
+sort={SUMO},%
+type={acronym},%
+first={SUMO},%
+firstplural={SUMOs},%
+text={SUMO},%
+plural={SUMOs},%
+description={Simulation of Urban Mobility},%
+descriptionplural={Simulation of Urban Mobility},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Simulation of Urban Mobility},%
+longplural={Simulation of Urban Mobilitys},%
+short={SUMO},%
+shortplural={SUMOs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{svm}%
+{%
+name={\acronymfont {\glsentryshort {svm}}},%
+sort={SVM},%
+type={acronym},%
+first={SVM},%
+firstplural={SVMs},%
+text={SVM},%
+plural={SVMs},%
+description={Support Vector Machine},%
+descriptionplural={Support Vector Machine},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Support Vector Machine},%
+longplural={Support Vector Machines},%
+short={SVM},%
+shortplural={SVMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{tcp}%
+{%
+name={\acronymfont {\glsentryshort {tcp}}},%
+sort={TCP},%
+type={acronym},%
+first={TCP},%
+firstplural={TCPs},%
+text={TCP},%
+plural={TCPs},%
+description={Transmission Control Protocol},%
+descriptionplural={Transmission Control Protocol},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Transmission Control Protocol},%
+longplural={Transmission Control Protocols},%
+short={TCP},%
+shortplural={TCPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{tls}%
+{%
+name={\acronymfont {\glsentryshort {tls}}},%
+sort={TLS},%
+type={acronym},%
+first={TLS},%
+firstplural={TLSs},%
+text={TLS},%
+plural={TLSs},%
+description={Transport Layer Security},%
+descriptionplural={Transport Layer Security},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Transport Layer Security},%
+longplural={Transport Layer Securitys},%
+short={TLS},%
+shortplural={TLSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{tn}%
+{%
+name={\acronymfont {\glsentryshort {tn}}},%
+sort={TN},%
+type={acronym},%
+first={TN},%
+firstplural={TNs},%
+text={TN},%
+plural={TNs},%
+description={Transport Network},%
+descriptionplural={Transport Network},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Transport Network},%
+longplural={Transport Networks},%
+short={TN},%
+shortplural={TNs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{tosca}%
+{%
+name={\acronymfont {\glsentryshort {tosca}}},%
+sort={TOSCA},%
+type={acronym},%
+first={TOSCA},%
+firstplural={TOSCAs},%
+text={TOSCA},%
+plural={TOSCAs},%
+description={Topology and Orchestration Specification for Cloud Applications},%
+descriptionplural={Topology and Orchestration Specification for Cloud Applications},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Topology and Orchestration Specification for Cloud Applications},%
+longplural={Topology and Orchestration Specification for Cloud Applicationss},%
+short={TOSCA},%
+shortplural={TOSCAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{trpo}%
+{%
+name={\acronymfont {\glsentryshort {trpo}}},%
+sort={TRPO},%
+type={acronym},%
+first={TRPO},%
+firstplural={TRPOs},%
+text={TRPO},%
+plural={TRPOs},%
+description={Trust Region Policy Optimization},%
+descriptionplural={Trust Region Policy Optimization},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Trust Region Policy Optimization},%
+longplural={Trust Region Policy Optimizations},%
+short={TRPO},%
+shortplural={TRPOs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{tti}%
+{%
+name={\acronymfont {\glsentryshort {tti}}},%
+sort={TTI},%
+type={acronym},%
+first={TTI},%
+firstplural={TTIs},%
+text={TTI},%
+plural={TTIs},%
+description={Transmission Time Interval},%
+descriptionplural={Transmission Time Interval},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Transmission Time Interval},%
+longplural={Transmission Time Intervals},%
+short={TTI},%
+shortplural={TTIs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{udm}%
+{%
+name={\acronymfont {\glsentryshort {udm}}},%
+sort={UDM},%
+type={acronym},%
+first={UDM},%
+firstplural={UDMs},%
+text={UDM},%
+plural={UDMs},%
+description={Unified Data Management},%
+descriptionplural={Unified Data Management},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Unified Data Management},%
+longplural={Unified Data Managements},%
+short={UDM},%
+shortplural={UDMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ue}%
+{%
+name={\acronymfont {\glsentryshort {ue}}},%
+sort={UE},%
+type={acronym},%
+first={UE},%
+firstplural={UEs},%
+text={UE},%
+plural={UEs},%
+description={User Equipment},%
+descriptionplural={User Equipment},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={User Equipment},%
+longplural={User Equipments},%
+short={UE},%
+shortplural={UEs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{uhd}%
+{%
+name={\acronymfont {\glsentryshort {uhd}}},%
+sort={UHD},%
+type={acronym},%
+first={UHD},%
+firstplural={UHDs},%
+text={UHD},%
+plural={UHDs},%
+description={Ultra High Definition},%
+descriptionplural={Ultra High Definition},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Ultra High Definition},%
+longplural={Ultra High Definitions},%
+short={UHD},%
+shortplural={UHDs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{umts}%
+{%
+name={\acronymfont {\glsentryshort {umts}}},%
+sort={UMTS},%
+type={acronym},%
+first={UMTS},%
+firstplural={UMTSs},%
+text={UMTS},%
+plural={UMTSs},%
+description={Universal Mobile Telecommunications System},%
+descriptionplural={Universal Mobile Telecommunications System},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Universal Mobile Telecommunications System},%
+longplural={Universal Mobile Telecommunications Systems},%
+short={UMTS},%
+shortplural={UMTSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{up}%
+{%
+name={\acronymfont {\glsentryshort {up}}},%
+sort={UP},%
+type={acronym},%
+first={UP},%
+firstplural={UPs},%
+text={UP},%
+plural={UPs},%
+description={User Plane},%
+descriptionplural={User Plane},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={User Plane},%
+longplural={User Planes},%
+short={UP},%
+shortplural={UPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{upf}%
+{%
+name={\acronymfont {\glsentryshort {upf}}},%
+sort={UPF},%
+type={acronym},%
+first={UPF},%
+firstplural={UPFs},%
+text={UPF},%
+plural={UPFs},%
+description={User Plane Function},%
+descriptionplural={User Plane Function},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={User Plane Function},%
+longplural={User Plane Functions},%
+short={UPF},%
+shortplural={UPFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{urllc}%
+{%
+name={\acronymfont {\glsentryshort {urllc}}},%
+sort={URLLC},%
+type={acronym},%
+first={URLLC},%
+firstplural={URLLCs},%
+text={URLLC},%
+plural={URLLCs},%
+description={Ultra-Reliable Low-Latency Communications},%
+descriptionplural={Ultra-Reliable Low-Latency Communications},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Ultra-Reliable Low-Latency Communications},%
+longplural={Ultra-Reliable Low-Latency Communicationss},%
+short={URLLC},%
+shortplural={URLLCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{v2x}%
+{%
+name={\acronymfont {\glsentryshort {v2x}}},%
+sort={V2X},%
+type={acronym},%
+first={V2X},%
+firstplural={V2Xs},%
+text={V2X},%
+plural={V2Xs},%
+description={Vehicle-to-Everything},%
+descriptionplural={Vehicle-to-Everything},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Vehicle-to-Everything},%
+longplural={Vehicle-to-Everythings},%
+short={V2X},%
+shortplural={V2Xs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{vnf}%
+{%
+name={\acronymfont {\glsentryshort {vnf}}},%
+sort={VNF},%
+type={acronym},%
+first={VNF},%
+firstplural={VNFs},%
+text={VNF},%
+plural={VNFs},%
+description={Virtual Network Function},%
+descriptionplural={Virtual Network Function},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Virtual Network Function},%
+longplural={Virtual Network Functions},%
+short={VNF},%
+shortplural={VNFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{vr}%
+{%
+name={\acronymfont {\glsentryshort {vr}}},%
+sort={VR},%
+type={acronym},%
+first={VR},%
+firstplural={VRs},%
+text={VR},%
+plural={VRs},%
+description={Virtual Reality},%
+descriptionplural={Virtual Reality},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Virtual Reality},%
+longplural={Virtual Realitys},%
+short={VR},%
+shortplural={VRs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{wcsac}%
+{%
+name={\acronymfont {\glsentryshort {wcsac}}},%
+sort={WCSAC},%
+type={acronym},%
+first={WCSAC},%
+firstplural={WCSACs},%
+text={WCSAC},%
+plural={WCSACs},%
+description={Weighted Constrained Soft Actor-Critic},%
+descriptionplural={Weighted Constrained Soft Actor-Critic},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Weighted Constrained Soft Actor-Critic},%
+longplural={Weighted Constrained Soft Actor-Critics},%
+short={WCSAC},%
+shortplural={WCSACs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{yaml}%
+{%
+name={\acronymfont {\glsentryshort {yaml}}},%
+sort={YAML},%
+type={acronym},%
+first={YAML},%
+firstplural={YAMLs},%
+text={YAML},%
+plural={YAMLs},%
+description={YAML Ain't Markup Language},%
+descriptionplural={YAML Ain't Markup Language},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={YAML Ain't Markup Language},%
+longplural={YAML Ain't Markup Languages},%
+short={YAML},%
+shortplural={YAMLs},%
+counter={page},%
+parent={},%
+%
+}%
+

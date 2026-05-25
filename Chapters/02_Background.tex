@@ -1,0 +1,927 @@
+% Background
+\part{Background}
+\setcounter{chapter}{0}
+
+% Chapter 1: 5G Network Overview
+\chapter{5G Network Overview}
+% ═══════════════════════════════════════════════════════════════════════════════
+
+\section*{Introduction}
+\addcontentsline{toc}{section}{Introduction}
+
+\acrshort{5g} wireless systems aim to support heterogeneous services with vastly different
+requirements---such as \acrshort{embb}, \acrshort{urllc}, and \acrshort{mmtc}---by partitioning a single
+physical infrastructure into multiple isolated logical networks through
+\textbf{network slicing}. This transformation is driven by the softwarization and
+virtualization of network functions using \textbf{\acrshort{sdn}}
+and \textbf{\acrshort{nfv}}, which allow for
+programmable, dynamic control over limited radio, computing, and transport
+resources.
+
+This chapter presents the architecture and optimization of \acrshort{5g} network slicing. It begins with an overview of the \acrshort{5g} slicing architecture, describing the main components across the \acrshort{ran} and core domains, as well as the key enabling technologies such as \acrshort{sdn} and \acrshort{nfv}. Next, the chapter introduces the different service types supported by network slicing and their specific \acrshort{qos} requirements. Finally, we present the resource allocation problem, discussing the mathematical formulation and the challenges of efficiently managing resources.
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{Evolution Toward 5G Networks}
+% ─────────────────────────────────────────────────────────────────────────────
+
+\subsection{From 1G to 4G}
+
+The history of mobile wireless communication is marked by a progression from
+analog voice services to high-speed digital data networks \cite{gupta2015survey}:
+
+\begin{itemize}
+    \item \textbf{First Generation (\acrshort{1g}):} Introduced in the early 1980s, \acrshort{1g} relied
+    on analog systems (such as AMPS, NMT, and TACS) primarily designed for voice
+    calls. These systems had limited capacity, poor voice quality, and lacked
+    security features.
+
+    \item \textbf{Second Generation (\acrshort{2g}):} Emerging in the late 1990s, \acrshort{2g} introduced
+    digital technology (GSM, CDMA), providing better voice clarity, longer battery
+    life, and the first data services like SMS and e-mail.
+
+    \item \textbf{Third Generation (\acrshort{3g}):} Established in the late 2000s, \acrshort{3g} systems
+    (UMTS, WCDMA) enabled high-speed mobile access to \acrshort{ip}-based services,
+    facilitating video calling and global roaming with transmission rates up to
+    2~Mbps.
+
+    \item \textbf{Fourth Generation (\acrshort{4g} LTE):} Standardized by 3GPP, \acrshort{4g} provides a
+    complete and reliable all-\acrshort{ip} solution for voice, data, and multimedia at much
+    higher data rates than previous generations.
+\end{itemize}
+
+\subsection{Limitations of 4G Networks}
+
+Despite its current global dominance, \acrshort{4g} LTE faces significant technical and
+architectural constraints:
+
+\begin{itemize}
+    \item \textbf{``One-Size-Fits-All'' Architecture:} \acrshort{4g} employs a uniform design
+    philosophy that provides the same network characteristics to all devices,
+    regardless of their specific communication requirements. This prevents the
+    network from offering the differentiated services required by modern vertical
+    industries \cite{li2017network}.
+
+    \item \textbf{Capacity and Latency Constraints:} \acrshort{4g} LTE typically experiences
+    latencies in the range of 30--50~ms, which is too high for real-time applications
+    like autonomous driving. It also struggles to handle the exponential surge in
+    mobile data traffic, which is predicted to reach 30.6 exabytes per month by
+    2022 \cite{cardenas2021enhancing}.
+
+    \item \textbf{Spectrum Saturation:} The radio spectrum currently used for \acrshort{4g} is
+    mostly situated below 6~GHz and is heavily saturated, making it difficult to find
+    the additional bandwidth needed for next-generation speeds \cite{cardenas2021enhancing,gupta2015survey}.
+
+    \item \textbf{Performance Bottlenecks:} \acrshort{4g} base stations are often inefficient
+    in energy consumption (contributing up to 80\% of network energy usage) and
+    cannot meet the ultra-low latency requirements (1~ms) needed for
+    mission-critical applications \cite{barakabitze2020network}.
+
+    \item \textbf{Limited Device Density:} \acrshort{4g} is designed to support roughly
+    $10^5$ devices per km$^2$, which is insufficient for the predicted billions of
+    connected IoT sensors.
+\end{itemize}
+
+\subsection{Why 5G Is Required}
+
+The transition to \acrshort{5g} is driven by the need for a ``Networked Society'' where data
+is accessible everywhere and every time.
+
+\paragraph*{Exponential Growth in Mobile Traffic and Devices}
+\begin{itemize}
+    \item \textbf{Traffic Surge:} \acrshort{ip} video traffic is predicted to account for 82\%
+    of all consumer Internet traffic by 2022. A single \acrshort{5g} connection is expected to
+    generate 4.7 times more data than a \acrshort{4g} connection \cite{barakabitze2020network}.
+
+    \item \textbf{Device Density:} The number of connected devices is projected to
+    reach hundreds of billions, far exceeding the world's population. Current \acrshort{4g}
+    networks cannot support the necessary connection density, whereas \acrshort{5g} aims to
+    support 1 million devices per km$^2$ \cite{li2017network,barakabitze2020network}.
+\end{itemize}
+
+\paragraph*{Limitations of 4G ``One-Size-Fits-All'' Architecture}
+\begin{itemize}
+    \item \textbf{Uniformity Constraints:} \acrshort{4g} LTE utilizes a one-size-fits-all
+    approach, providing the same network characteristics to all devices regardless of
+    their specific communication needs.
+
+    \item \textbf{Lack of Differentiated Services:} \acrshort{4g} was focused primarily on
+    transporting \acrshort{ip} flows without guaranteed \acrshort{qos}, making it
+    insufficient for vertical industries like e-health or smart factories that require
+    specific performance guarantees \cite{lagrange2020principes,cardenas2021enhancing}.
+
+    \item \textbf{Spectrum Saturation:} Most current mobile communication occurs
+    below 6~GHz, a range that is now heavily saturated \cite{cardenas2021enhancing}. \acrshort{5g} is required
+    to exploit higher frequency bands, such as \acrshort{mmwave}, to provide
+    the massive capacity needed for the future \cite{marsch2016preliminary,lagrange2020principes}.
+\end{itemize}
+
+\paragraph*{Support for Heterogeneous Service Categories}
+\acrshort{5g} is required to simultaneously support three distinct service types with vastly
+different requirements that \acrshort{4g} cannot handle together:
+
+\begin{itemize}
+    \item \textbf{\acrshort{embb}:} Required for high-capacity
+    applications like 4K/8K UHD video and Virtual/Augmented Reality (\acrshort{vr}/\acrshort{ar})
+    \cite{li2017network}.
+
+    \item \textbf{\acrshort{urllc}:} Essential for
+    mission-critical services such as autonomous driving, industrial robotics, and
+    remote surgery, where end-to-end latency must be less than 1~ms \cite{li2017network}.
+
+    \item \textbf{\acrshort{mmtc}:} Necessary to
+    connect a massive number of low-power IoT devices that transmit small data
+    payloads sporadically \cite{marsch2016preliminary,popovski2018wireless}.
+\end{itemize}
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{5G Architecture and Service Types}
+% ─────────────────────────────────────────────────────────────────────────────
+
+\subsection{5G Core Network}
+
+The \textbf{\acrshort{5gc}} marks a major shift from previous generations,
+moving away from traditional hardware-based designs toward a cloud-native,
+\textbf{\acrshort{sba}}. It is built to handle mobile voice, data,
+and Internet services with greater flexibility, allowing it to meet the needs of a
+wide variety of applications \cite{kurose2021computer,lagrange2020principes}.
+
+\paragraph*{\acrshort{sba} and Philosophy}
+Unlike the \acrshort{4g} core, which was focused on transporting \acrshort{ip} flows often without \acrshort{qos}
+guarantees, the \acrshort{5gc} is specialised to meet specific performance criteria for
+various market segments:
+
+\begin{itemize}
+    \item \textbf{Web Technology Integration:} The principal innovation in the \acrshort{5gc}
+    is the intensive use of web technologies for signaling.
+
+    \item \textbf{Stateless \acrshort{nf}s:} \acrshort{nf}s are
+    designed to be entirely software-based, running on virtual machines. They
+    operate in a client-server mode and are stateless, allowing them to adapt
+    dynamically to load variations.
+
+    \item \textbf{The Concept of ``Resource'':} Communication within the core is
+    based on RESTful \acrshort{api}s. Every piece of information---such as a terminal's state
+    or a network element's status---is treated as a ``resource'' that can be created,
+    read, updated, or deleted (\acrshort{crud}).
+
+    \item \textbf{\acrshort{sbi} Protocol Stack:} Signaling between
+    \acrshort{nf}s occurs over \acrshort{sbi}s using a protocol stack of \acrshort{http}/2 over \acrshort{tcp}/\acrshort{ip}, often
+    secured with \acrshort{tls} \cite{lagrange2020principes}.
+\end{itemize}
+
+\paragraph*{Key \acrshort{nf}s}
+The \acrshort{5gc} is made up of several specialised functional entities, each focused on
+specific tasks \cite{lagrange2020principes}:
+
+\begin{itemize}
+    \item \textbf{\acrshort{amf}:} Evolved from the
+    \acrshort{4g} \acrshort{mme}, the \acrshort{amf} handles device registration, connection management, and
+    mobility tasks. It keeps track of connection and session info but does not
+    handle user data traffic.
+
+    \item \textbf{\acrshort{smf}:} Also derived from the \acrshort{4g}
+    \acrshort{mme}, the \acrshort{smf} manages session setup, modification, and release. It works with
+    the user plane, manages \acrshort{ip} addresses, and can act like a \acrshort{dhcp} server
+    \cite{kurose2021computer}.
+
+    \item \textbf{\acrshort{upf}:} The \acrshort{upf} is fully dedicated to the
+    user data plane. It moves data between the \acrshort{ran} and
+    external networks. Because it can be deployed at the network edge, it helps
+    reduce latency for time-sensitive applications \cite{lagrange2020principes,li2017network}.
+
+    \item \textbf{\acrshort{udm}:} Acts as the central database for
+    subscriber profiles and authentication information.
+
+    \item \textbf{\acrshort{ausf}:} Works with the \acrshort{udm} to
+    authenticate devices trying to access the network.
+
+    \item \textbf{\acrshort{nrf}:} A directory service that lets
+    \acrshort{nf} instances find and communicate with each other based on their capabilities.
+
+    \item \textbf{\acrshort{nssf}:} Chooses which network
+    slice a user will connect to, ensuring the slice meets their service requirements.
+
+    \item \textbf{\acrshort{pcf}:} Enforces policies for \acrshort{qos} and
+    charging on user sessions.
+
+    \item \textbf{\acrshort{nef}:} A new feature that allows \acrshort{5g} to
+    securely share network events and capabilities (like location info) with
+    authorised third-party applications.
+\end{itemize}
+
+\paragraph*
+The \acrshort{5gc} strictly enforces the \textbf{\acrshort{cups}}
+principle \cite{lagrange2020principes,kurose2021computer}:
+
+\begin{itemize}
+    \item \textbf{Control Plane:} Includes functions like \acrshort{amf}, \acrshort{smf}, and \acrshort{pcf}, which
+    manage signaling and logic.
+
+    \item \textbf{User Plane:} Consists solely of the \acrshort{upf}, which is responsible for
+    packet processing and routing. This separation allows the control plane to remain
+    centralised while the user plane is distributed according to demand.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Figure/5G_Core_Architecture.png}
+    \caption{\acrshort{5g} Core Network Architecture \cite{lagrange2020principes}.}
+    \label{fig:5g_core_arch}
+\end{figure}
+
+% ─────────────────────────────────────────────────────────────────────────────
+\subsection{5G Radio Access Network (\acrshort{ngran})}
+% ─────────────────────────────────────────────────────────────────────────────
+
+The \textbf{\acrshort{ngran}} is a critical pillar
+of the \acrshort{5g} system, responsible for managing radio communications between User
+Equipment (\acrshort{ue}) and the \acrshort{5gc}. Unlike the rigid architecture of \acrshort{4g}, the
+\acrshort{5g} \acrshort{ran} is characterised by its functional disaggregation, softwarization, and
+flexibility to support diverse service requirements \cite{gupta2015survey,subedi2021network}.
+
+\paragraph*{The gNB and Architectural Disaggregation} 
+The fundamental base station in \acrshort{5g} NR is the \textbf{\acrshort{gnb}}. To enable scalability and cost-efficiency, the \acrshort{gnb} is disaggregated into three
+distinct logical units:
+
+\begin{itemize}
+    \item \textbf{\acrshort{cu}:} A logical node that typically handles the
+    upper layers of the \acrshort{5g} protocol stack and manages non-real-time functions. Its
+    responsibilities include \acrshort{rrm}, admission control,
+    and congestion control. Because its operations are not strictly timing-critical,
+    the \acrshort{cu} is often virtualised and hosted on cloud platforms within data centres or
+    regional sites.
+
+    \item \textbf{\acrshort{du}:} Responsible for managing lower-layer
+    protocols and time-critical radio operations. It typically hosts functions such as
+    the \acrshort{mac}, \acrshort{rlc}, and high-level
+    \acrshort{phy} layer tasks. The placement of the \acrshort{du} is highly dependent on the
+    available backhaul capacity.
+
+    \item \textbf{\acrshort{ru}:} Also known as the \acrshort{rrh}, it
+    is the physical component located at the antenna site that interfaces directly
+    with the air interface. Its primary functions include \acrshort{rf}
+    processing, filtering, digital-to-analog conversion, and signal amplification.
+    In a \acrshort{5g} environment, the \acrshort{ru} plays a critical role in supporting advanced radio
+    technologies like Massive \acrshort{mimo} and beamforming.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Figure/Ran_Architecture.png}
+    \caption{\acrshort{5g} \acrshort{ran} Architecture (\acrshort{gnb} disaggregation) \cite{bertenyi2018ng}.}
+    \label{fig:ran_arch}
+\end{figure}
+
+\subsubsection*{5G New Radio (NR) Protocol Stack}
+The \acrshort{5g} NR protocol stack, often referred to as the air interface, is organised into
+three distinct layers that govern the interaction between the \acrshort{ue} and the network
+infrastructure. In the \acrshort{5g} disaggregated architecture, these layers are distributed
+across the \acrshort{cu} and \acrshort{du} to enable flexible resource management and network
+slicing.
+
+\begin{itemize}
+    \item \textbf{Layer 3: \acrshort{rrc}}\\
+          \acrshort{rrc} is the highest layer in the access stratum and is responsible for all \acrshort{cp}
+          signaling between the \acrshort{ue} and the \acrshort{gnb}. It manages connection
+          establishment, maintenance, and release, handles signaling for security
+          configurations, and supports mobility management procedures such as handovers.
+          A major \acrshort{5g} enhancement at this layer is the introduction of the
+          ``\acrshort{rrc} Connected Inactive'' state, which allows \acrshort{ue}s to remain dormant while
+          preserving their \acrshort{ran} context, thereby significantly reducing signaling overhead
+          and transition latency \cite{marsch2016preliminary,subedi2021network}.
+
+    \item \textbf{Layer 2: Data Link Layer}\\
+          This layer is subdivided into three critical sublayers:
+          \begin{itemize}
+              \item \textbf{\acrshort{pdcp}:} Handles \acrshort{ip} header
+                    compression, encryption/decryption of user data, and integrity protection. It
+                    serves as a vital point for User Plane (\acrshort{up}) aggregation in multi-connectivity
+                    and dual-connectivity scenarios \cite{kurose2021computer,marsch2016preliminary}.
+
+              \item \textbf{\acrshort{rlc}:} Responsible for the fragmentation and
+                    reassembly of \acrshort{ip} datagrams and provides error correction through \acrshort{arq}. It operates in three modes---Transparent (TM),
+                    Unacknowledged (UM), and Acknowledged (AM)---to meet the varying reliability
+                    needs of different \acrshort{5g} services \cite{kurose2021computer,ahmed2021harq}.
+
+              \item \textbf{\acrshort{mac}:} Manages access to the shared
+                    physical medium, performing packet scheduling and priority handling for
+                    different users. It also manages \acrshort{harq}, a mechanism that
+                    combines \acrshort{fec} with link-layer retransmissions for
+                    rapid error recovery \cite{reddy2021downlink,ahmed2021harq}.
+          \end{itemize}
+
+    \item \textbf{Layer 1: \acrshort{phy} Layer}\\
+          The \acrshort{phy} layer handles the actual transmission and reception of data as radio
+          signals over the air interface \cite{marsch2016preliminary}. It implements modulation, channel
+          coding, and beamforming to maximise spectral efficiency \cite{reddy2021downlink}. In \acrshort{5g}, it
+          utilises a flexible numerology and advanced waveforms (such as \acrshort{ofdm} or \acrshort{fbmc})
+          that allow the frame structure and subcarrier spacing to be tailored for specific
+          frequency bands and service requirements, such as \acrshort{mmwave} or
+          \acrshort{urllc} \cite{marsch2016preliminary,subedi2021network}.
+\end{itemize}
+
+\paragraph*{Deployment Modes: \acrshort{sa} vs.\ \acrshort{nsa}}
+\begin{itemize}
+    \item \textbf{\acrshort{nsa}:} An intermediary solution that leverages
+    existing \acrshort{4g} LTE infrastructure. The network uses the \acrshort{4g} core (\acrshort{epc}) for
+    signaling and control, while the \acrshort{5g} NR radio link is added as a secondary
+    connection to provide higher data rates \cite{lagrange2020principes,cardenas2021enhancing}.
+
+    \item \textbf{\acrshort{sa}:} The full realisation of \acrshort{5g}, utilising the \acrshort{5gc} for both the control and user planes. It operates independently of
+    the \acrshort{4g} network, leading to a simpler architecture and improved efficiency. \acrshort{sa}
+    mode is essential for supporting advanced features like end-to-end network
+    slicing \cite{lagrange2020principes,cardenas2021enhancing}.
+\end{itemize}
+
+% ─────────────────────────────────────────────────────────────────────────────
+\subsection{5G Service Categories}
+% ─────────────────────────────────────────────────────────────────────────────
+
+\acrshort{5g} services are divided into three main categories to respond to the different
+needs of today's connected society. Unlike previous generations that followed a
+single ``one-size-fits-all'' model, \acrshort{5g} introduces a more flexible approach where
+each category is designed to meet specific performance requirements
+\cite{li2017network,subedi2021network}:
+
+\begin{itemize}
+    \item \textbf{\acrshort{embb}:} Also referred to as extreme
+    mobile broadband (xMBB), this category focuses on providing stable connections
+    with extremely high peak data rates and massive capacity. It is designed to
+    support data-intensive applications such as 4K/8K UHD video streaming,
+    \acrshort{vr}, and \acrshort{ar}. The goal for \acrshort{embb} is to
+    provide throughput of 1--10~Gbps with reliable access even in dense urban
+    environments \cite{popovski2018wireless,marsch2016preliminary}.
+
+    \item \textbf{\acrshort{urllc}:} Sometimes
+    called ultra-reliable machine-type communications (uMTC), this category targets
+    mission-critical services that require immediate response and near-perfect
+    reliability. Key use cases include autonomous vehicles, industrial robotics,
+    remote surgery, and smart grid control \cite{subedi2021network}. \acrshort{urllc} requires
+    end-to-end latency of less than 1~ms and service reliability levels as high as
+    99.999\% \cite{ahmed2021harq}.
+
+    \item \textbf{\acrshort{mmtc}:} Designed to
+    provide wireless connectivity for up to tens of billions of network-enabled
+    devices, primarily for the \acrshort{iot} \cite{marsch2016preliminary}. It
+    focuses on high connection density and extreme energy efficiency rather than
+    high speed. Typical applications include smart cities, environmental sensor
+    networks, and asset tracking. The objective is to support 1 million devices per
+    km$^2$ and provide a battery life of up to 10 years for low-power terminals \cite{marsch2016preliminary}.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Figure/5G_Services.png}
+    \caption{\acrshort{5g} Service Categories \cite{marsch2016preliminary}.}
+    \label{fig:5g_services}
+\end{figure}
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{Network Slicing Concepts}
+% ─────────────────────────────────────────────────────────────────────────────
+
+\subsection{Definition of Network Slicing}
+
+Network slicing is defined as an \acrshort{e2e} logical network provisioned
+with a set of isolated virtual resources on a shared physical infrastructure. It
+operates as a \textbf{\acrshort{naas}} model, allowing operators to
+create customised virtual networks that give tenants the illusion of operating
+their own dedicated physical network. Each slice includes its own virtual
+resources, topology, traffic flows, and provisioning rules \cite{li2017network}.
+
+\subsection{Logical Network Partitioning}
+
+The \acrshort{itu} views network slicing as a
+mechanism that facilitates \textbf{\acrshort{linp}}.
+These partitions are composed of multiple virtual resources that are mutually
+isolated and equipped with their own programmable control and data planes. This
+partitioning ensures performance guarantees and security for each tenant, meaning
+that congestion or a security attack on one slice does not affect the operation of
+others \cite{barakabitze2020network}.
+
+\subsection{\acrshort{e2e} Network Slicing}
+
+\acrshort{e2e} network slicing allows a single physical infrastructure to be partitioned into
+multiple isolated logical networks, providing a \acrshort{naas} model tailored to specific
+user requirements. To function effectively, an \acrshort{e2e} slice must be consistently
+provisioned across three primary segments: the \acrshort{ran}, the
+\acrshort{tn}, and the \acrshort{cn} \cite{chahbar2021comprehensive}.
+
+\begin{itemize}
+    \item \textbf{\acrshort{ran} Slicing}\\
+          \acrshort{ran} slicing is achieved through the logical abstraction of physical radio
+          resources, such as spectrum and base station hardware \cite{li2017network}. The task of
+          a \acrshort{ran} slice is to provide flexible spectrum management and differentiated radio
+          access methods based on service needs. This is enabled by a
+          \textbf{\acrshort{sdran}} architecture, where a centralised
+          controller manages radio-scheduling mechanisms and allocates resources like
+          \acrshort{prb}s based on real-time traffic demand
+          \cite{chien2020resource,subedi2021network}.
+
+    \item \textbf{\acrshort{tn} Slicing}\\
+          The transport network segment provides the end-to-end connectivity that stitches
+          the \acrshort{ran} and Core sub-slices together. A transport slice consists of a set of
+          connections with deterministic \acrshort{sla}s for bandwidth
+          and latency, implemented through technologies like \acrshort{ip}/MPLS, optics, or
+          microwave. Depending on the deployment, there can be up to four transport
+          sub-slices: \textbf{Fronthaul} (connecting \acrshort{ru} to \acrshort{du}), \textbf{Midhaul} (connecting
+          \acrshort{du} to \acrshort{cu}), \textbf{Backhaul} (connecting \acrshort{ran} to \acrshort{cn}), and the segment connecting
+          the \acrshort{cn} to external applications \cite{chahbar2021comprehensive}.
+
+    \item \textbf{\acrshort{cn} Slicing}\\
+          Core network slicing leverages \acrshort{sdn} and \acrshort{nfv} to create modular, software-based
+          environments. The core is designed using a \acrshort{sba},
+          where network functions are deployed as \acrshort{vnf}s
+          running on commodity servers or cloud data centres \cite{chien2020resource}. A critical
+          feature of core slicing is \acrshort{cups}; for instance, a low-latency slice can distribute
+          its \acrshort{upf} to the network edge (via \acrshort{mec}) while keeping control functions centralised
+          for easier management. The overall lifecycle of these core slices, including their
+          automated creation, scaling, and deletion, is coordinated by a \textbf{\acrshort{mano}} framework \cite{subedi2021network,barakabitze2020network}.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Figure/5G_Network_Full_Architecture.png}
+    \caption{\acrshort{5g} End-to-End Network Slicing Architecture \cite{barakabitze2020network}.}
+    \label{fig:e2e_slicing}
+\end{figure}
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{Enabling Technologies}
+% ─────────────────────────────────────────────────────────────────────────────
+
+\subsection{\acrshort{sdn}}
+
+\acrshort{sdn} enables flexible \acrshort{5g} orchestration by \textbf{decoupling the network's control logic from data forwarding}, allowing for a \textbf{logically centralized view} of the entire infrastructure. Through standardized interfaces like \textbf{OpenFlow} (southbound) and various \textbf{\acrshort{api}s} (northbound), the network becomes directly programmable, enabling the controller to install specific \textbf{match-plus-action rules in data-plane switches}. In this framework, \textbf{network slices} are managed as distinct client contexts, with the controller enforcing policies to ensure each slice consistently fulfills its specific \textbf{performance and \acrshort{qos} requirements} \cite{barakabitze2020network}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Figure/SDN_Architecture.png}
+    \caption{\acrshort{sdn}-based network slicing architecture \cite{barakabitze2020network}.}
+    \label{fig:sdn_arch}
+\end{figure}
+
+\subsection{\acrshort{nfv}}
+
+\textbf{\acrshort{nfv}} separates network functions from dedicated hardware so they can run as software on general-purpose servers. Traditional devices like firewalls and routers become \textbf{\acrshort{vnf}s} running in virtual machines or containers. The \textbf{\acrshort{mano} framework} manages \acrshort{vnf}s by handling their creation, configuration, and scaling based on traffic demand. \acrshort{vnf}s can also be organized using \textbf{\acrshort{sfc}} to provide complete network services. In network slicing, \acrshort{nfv} allows different slices to deploy customized \acrshort{vnf}s depending on their requirements, such as lightweight \acrshort{vnf}s for IoT or high-capacity \acrshort{vnf}s for mobile broadband \cite{li2017network}.
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{Resource Management Challenges in 5G Network Slicing}
+% ─────────────────────────────────────────────────────────────────────────────
+\subsection{Resource Types in 5G Networks}
+
+\paragraph*{Radio Resources}
+\begin{itemize}
+    \item \textbf{\acrshort{prb}s:} These are the basic scheduling
+    units in \acrshort{5g} NR, defined as 12 consecutive subcarriers in the frequency domain
+    and one \acrshort{tti} in the time domain \cite{reddy2021downlink,wang2020resource}. Unlike \acrshort{4g}, \acrshort{5g} \acrshort{prb}s have flexible shapes and numerologies
+    to accommodate different services, such as shorter time durations for
+    low-latency tasks or wider bandwidths for high-speed data.
+
+    \item \textbf{Power:} Total transmit power is a critical constraint used to
+    achieve target error rates while maximising throughput \cite{ahmed2021harq,ajibare2019resource}.
+    It can be dynamically optimised to balance reliability and power efficiency,
+    particularly for power-constrained IoT devices.
+
+    \item \textbf{Spectrum:} \acrshort{5g} operates across a wide range of frequencies,
+    categorised into \acrshort{fr1} for broad coverage and \acrshort{fr2} for multi-gigabit capacity \cite{ajibare2019resource}.
+    Optimisation involves dynamic spectrum sharing and managing interference between
+    licensed, unlicensed, and shared bands \cite{marsch2016preliminary}.
+\end{itemize}
+
+\paragraph*{Computing Resources}
+\begin{itemize}
+    \item \textbf{\acrshort{cpu}:} With the shift to \acrshort{nfv}, core and radio
+    functions run as software-based \acrshort{vnf}s on standard commodity servers. Computing
+    capacity is treated as a ``soft resource'' that must be dynamically allocated and
+    scaled \cite{marsch2016preliminary}.
+
+    \item \textbf{Memory (Storage):} Memory is essential for hosting \acrshort{vnf}s and
+    storing subscriber data. \textbf{\acrshort{mec}} pushes these
+    storage resources closer to the user to facilitate local data caching, which
+    significantly reduces the load on the backhaul and improves response times
+    \cite{li2017network,chien2020resource}.
+\end{itemize}
+
+\paragraph*{Transport Resources}
+\begin{itemize}
+    \item \textbf{Backhaul Capacity:} This refers to the available bandwidth on the
+    links (fiber, microwave, etc.) connecting the \acrshort{ran} to the core network
+    \cite{chahbar2021comprehensive}. The available capacity determines the functional split of
+    the base station; a high-capacity backhaul allows for more centralised
+    processing \cite{gupta2015survey}.
+
+    \item \textbf{Latency:} A primary performance indicator, \acrshort{5g} targets an
+    end-to-end latency of less than 1~ms for mission-critical services
+    \cite{chien2020resource}. Transport resources are optimised by using deterministic
+    \acrshort{sla}s, minimising packet forwarding hops, and strategically placing user-plane
+    functions at the network edge \cite{li2017network}.
+\end{itemize}
+
+% ─────────────────────────────────────────────────────────────────────────────
+\subsection{Resource Allocation Problem in Network Slicing}
+% ─────────────────────────────────────────────────────────────────────────────
+
+The resource allocation problem in \acrshort{5g} network slicing mathematically defines the
+challenge of hosting diverse services on a common infrastructure. This problem is
+typically formulated through three core dimensions.
+
+\paragraph*{Multi-Slice Environment}
+The \acrshort{5g} system operates as a multi-slice environment where a single physical
+infrastructure is partitioned into multiple isolated logical networks
+\cite{barakabitze2020network}:
+
+\begin{itemize}
+    \item \textbf{Service Coexistence:} This environment must simultaneously
+    support diverse categories such as \acrshort{embb} (high data rates), \acrshort{urllc} (ultra-low
+    latency), and \acrshort{mmtc} (massive connectivity), each requiring different protocol
+    behaviours and network architectures \cite{marsch2016preliminary}.
+
+    \item \textbf{Multi-Tenancy:} The architecture often involves a multi-tenancy
+    scenario where multiple \acrshort{mvno}s or vertical
+    industries share the same physical \acrshort{ran} and core resources provided by an
+    \acrshort{inp} \cite{ajibare2019resource}.
+
+    \item \textbf{Dynamic Nature:} Slices are not static; they must be capable of
+    scaling up or down as user numbers and service requirements change in real-time
+    \cite{ajibare2019resource}.
+\end{itemize}
+
+\paragraph*{Limited Resources}
+Wireless network infrastructure is inherently confined by resource scarcity,
+requiring intelligent distribution to satisfy all stakeholders \cite{ahmed2021harq}:
+
+\begin{itemize}
+    \item \textbf{Radio Resources:} These include limited spectrum, total transmit
+    power, and \acrshort{prb}s. In \acrshort{5g} NR, \acrshort{prb}s have mixed numerologies, making alignment and
+    allocation more complex \cite{wang2020resource}.
+
+    \item \textbf{Computing and Storage:} Finite \acrshort{cpu} and memory are required to
+    instantiate modular \acrshort{vnf}s within the core and at the edge.
+
+    \item \textbf{Transport and Space:} Resources are also constrained by
+    backhaul/fronthaul capacity and physical latency limits, as well as the spatial
+    dimension in Massive \acrshort{mimo} systems where users are separated by active beams
+    \cite{reddy2021downlink}.
+
+    \item \textbf{Complexity Factors:} Reusage of resources is further complicated
+    by resource fragmentation and \acrshort{ini} when
+    different slice types overlap \cite{wang2020resource}.
+\end{itemize}
+
+\paragraph*{Conflicting \acrshort{qos} Requirements}
+The primary difficulty in problem formulation is that slices possess distinct and
+often clashing performance targets \cite{ahmed2021harq}:
+
+\begin{itemize}
+    \item \textbf{Competing Performance Goals:} There is an inherent conflict
+    between high reliability and ultra-low latency in \acrshort{urllc}, which often requires
+    redundant resources that could otherwise be used to increase capacity
+    \cite{mamane2022scheduling}.
+
+    \item \textbf{Throughput vs.\ Fairness:} Optimisation often faces a trade-off
+    between maximising the overall system throughput and maintaining fairness among
+    users with poor channel conditions or different priorities \cite{wang2020resource}.
+
+    \item \textbf{Isolation vs.\ Efficiency:} While strict performance isolation is
+    required to ensure a surge in one slice does not impact another, the network must
+    also maximise resource utilisation (multiplexing gain) to remain cost-effective
+    \cite{marsch2016preliminary}.
+
+    \item \textbf{Two-Tier Priority:} The system must manage a two-fold
+    prioritisation challenge: the inter-slice priority (between different logical
+    networks) and the intra-slice priority (between individual users within the same
+    slice) \cite{ajibare2019resource}.
+\end{itemize}
+
+% ─────────────────────────────────────────────────────────────────────────────
+\subsection{Static vs.\ Dynamic Resource Allocation}
+% ─────────────────────────────────────────────────────────────────────────────
+
+In the context of \acrshort{5g} network slicing and resource management, the choice between
+static and dynamic allocation represents a fundamental trade-off between
+management simplicity and network efficiency.
+
+\subsubsection*{Static Resource Allocation}
+\textbf{Static Resource Allocation} refers to assigning resources in a fixed,
+predetermined manner for each transmission or slice. From the user perspective,
+it helps individual users achieve consistent throughput. However, from the network
+perspective, it is often considered inefficient \cite{ahmed2021harq}; in \acrshort{mec}, static dimensioning leads to resource underutilisation during
+low traffic periods and higher blocking rates during demand spikes because the
+system cannot adapt dynamically \cite{haibeh2022survey}.
+
+\subsubsection*{Dynamic Resource Allocation}
+\textbf{Dynamic Resource Allocation} uses feedback information to determine the
+optimal amount of resources required for each transmission or slice in real time
+\cite{ahmed2021harq}. It is a primary objective of \acrshort{sdn} and \acrshort{nfv}, which make the network
+software-configurable and programmable \cite{barakabitze2020network}. This approach
+improves efficiency and capacity by maximising resource utilisation and allowing
+the network to support a larger number of users through allocating only the
+necessary resources at any given moment \cite{ahmed2021harq}. It also provides
+elasticity, enabling slices to scale up or down dynamically as user numbers and
+traffic patterns change, which is essential for the \acrshort{naas} model \cite{li2017network}.
+Furthermore, it supports \acrshort{qos} management by allowing the network to meet strict
+performance targets, such as minimising latency for \acrshort{urllc} or maximising
+throughput for \acrshort{embb}, through on-demand resource reconfiguration \cite{subedi2021network}.
+
+\begin{table}[h!]
+\centering
+\caption{Static vs.\ Dynamic Resource Allocation Comparison}
+\label{tab:static_dynamic_grid}
+\begin{tabular}{|p{3cm}|p{5cm}|p{5cm}|}
+\hline
+\textbf{Feature} & \textbf{Static Allocation} & \textbf{Dynamic Allocation} \\
+\hline
+Resource Usage   & Fixed and predetermined \cite{ahmed2021harq} & Based on real-time feedback \\
+\hline
+Efficiency       & Often leads to waste/underutilisation \cite{haibeh2022survey} & Maximises utilisation and spectral efficiency \cite{ajibare2019resource} \\
+\hline
+Scalability      & Limited; prone to blocking during peaks \cite{barakabitze2020network} & Highly scalable; accommodates more users \\
+\hline
+Complexity       & Lower management overhead \cite{haibeh2022survey} & Requires intelligent scheduling algorithms \cite{ahmed2021harq} \\
+\hline
+\acrshort{5g} Suitability   & Less ideal for heterogeneous services & Essential for \acrshort{5g} network slicing and \acrshort{naas} \cite{ajibare2019resource} \\
+\hline
+\end{tabular}
+\end{table}
+
+% Chapter 2: Artificial Intelligence for Network Optimization
+\chapter{Artificial Intelligence for Network Optimization: \acrshort{ml}, \acrshort{rl}, and \acrshort{drl} Overview}
+% ═══════════════════════════════════════════════════════════════════════════════
+
+\section*{Introduction}
+\addcontentsline{toc}{section}{Introduction}
+
+\acrshort{ai} is a key part of modern computing. It focuses on
+creating ``intelligent agents'' that can observe their environment and take actions
+on their own to reach certain goals. As systems get more complex, \acrshort{ai} has moved
+from rule-based approaches to \textbf{\acrshort{ml}}, which allows
+computers to learn from data and improve their performance.
+
+In this chapter, we give an overview of \acrshort{ai} techniques used for managing networks
+automatically. We first explain the main types of \acrshort{ml}: supervised, unsupervised,
+and reinforcement learning, showing how they learn and what they aim to
+optimise. Then, we introduce \textbf{\acrshort{drl}}, which
+combines reinforcement learning with deep neural networks to handle large and
+complex environments, like \acrshort{5g} networks. Finally, we describe
+\textbf{\acrshort{ppo}}, a modern algorithm that helps train
+\acrshort{ai} agents efficiently and safely.
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{Artificial Intelligence}
+% ─────────────────────────────────────────────────────────────────────────────
+
+\acrshort{ai} is defined as the study of ``intelligent agents,'' which refers to any device that
+perceives its environment and takes actions designed to maximise its likelihood of
+successfully achieving its goals. Informally, the term is applied when a machine
+mimics functions associated with human minds, such as \textbf{learning and
+problem-solving}. Historically, the field has been divided into two primary
+approaches \cite{li2017drl}:
+
+\subsection{Rule-Based AI (Top-Down / Symbolic)}
+
+This approach, often called ``top-down,'' starts by implementing high-level
+functions and reasoning processes directly into the system:
+
+\begin{itemize}
+    \item \textbf{Expert Systems:} Software systems that solve narrowly defined
+    problems using information and reasoning techniques typically associated with a
+    human expert.
+
+    \item \textbf{Symbolic Rules:} In this model, the ``intelligence'' is derived
+    from handcrafted rules and symbolic logic \cite{li2017drl}.
+
+    \item \textbf{Dialogue Systems:} Earlier iterations of conversational agents
+    were built using symbolic rule or template-based methods \cite{li2017drl}.
+
+    \item \textbf{Logic and Theorems:} Early successes include theorem-proving
+    programs like the ``Logic Theorist'' \cite{li2017drl}.
+\end{itemize}
+
+\subsection{Machine Learning (Bottom-Up / Data-Driven)}
+
+\acrshort{ml} is a subfield of \acrshort{ai} that focuses on how computers can
+simulate human learning activities to obtain new knowledge and skills \cite{li2017drl}:
+
+\begin{itemize}
+    \item \textbf{Bottom-Up Approach:} This method typically looks at the neuron
+    level (neural networks) and works upward to create higher-level functions.
+
+    \item \textbf{Learning from Data:} Rather than following pre-programmed rules,
+    \acrshort{ml} is about learning from data samples to make predictions or decisions
+    \cite{li2017drl}.
+
+    \item \textbf{Evolutionary Improvement:} An iterative process where the system
+    identifies patterns in existing knowledge to continuously improve its own
+    performance and achievement.
+
+    \item \textbf{Deep Learning:} A modern subset of machine learning that uses
+    ``deep'' neural networks with many hidden layers to automatically find compact,
+    low-dimensional representations of high-dimensional data, such as pixels or
+    text \cite{li2017drl}.
+\end{itemize}
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{Machine Learning Overview}
+% ─────────────────────────────────────────────────────────────────────────────
+
+\acrshort{ml} is a subfield of \acrshort{ai} that focuses on
+using computers to simulate human learning activities, allowing systems to obtain
+new knowledge, identify patterns in existing data, and continuously improve their
+performance through experience \cite{li2017drl}. Based on the literature, \acrshort{ml}
+is categorised into three primary types:
+
+\subsection{Supervised Learning}
+
+Supervised learning involves training a model on labeled data, where the desired
+output is already known. The system learns to map inputs to specific outputs based
+on provided examples. Its primary tasks include \textbf{classification}, which
+predicts categorical outputs such as identifying whether an image contains a
+specific object or detecting network intrusions, and \textbf{regression}, which
+predicts numerical, continuous outputs like estimating signal strength or data
+rates. Supervised learning is generally one-shot or myopic, focusing on the
+immediate accuracy of a single prediction rather than on a sequence of events
+\cite{li2017drl}.
+
+\subsection{Unsupervised Learning}
+
+Unsupervised learning attempts to extract meaningful information or hidden
+structures from data without any labels. The model identifies similarities or
+patterns within the raw data itself. Its primary tasks include \textbf{clustering},
+which groups similar data points together; \textbf{representation learning}, which
+finds simpler, low-dimensional representations of data to facilitate further
+processing; and \textbf{density estimation}, which determines the distribution of
+data points within a space. Advanced frameworks, such as
+\textbf{\acrshort{gan}s}, involve a generator and
+discriminator competing to learn the underlying data distribution \cite{li2017drl}.
+
+\subsection{\acrshort{rl}}
+
+Reinforcement learning is about an agent interacting with an environment to learn
+an optimal behaviour or policy through trial and error. Unlike supervised learning,
+there are no labels; instead, the agent receives evaluative feedback in the form of
+rewards or punishments. The key components include:
+
+\begin{itemize}
+    \item The \textbf{agent} and \textbf{environment}, where the agent observes a
+    state $(s)$, takes an action $(a)$, and receives a reward $(r)$ from the
+    environment.
+    \item The \textbf{policy $(\pi)$}, which is the strategy the agent uses to
+    decide which action to take based on the current state.
+    \item The \textbf{value function}, which predicts the total accumulated,
+    discounted future reward and measures how ``good'' a specific state or action
+    is in the long run \cite{li2017drl}.
+\end{itemize}
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{\acrshort{rl} Overview}
+% ─────────────────────────────────────────────────────────────────────────────
+
+Reinforcement learning is a branch of artificial intelligence focused on how an
+autonomous agent interacts with a dynamic environment to learn optimal behaviours
+through trial and error. Unlike supervised learning, \acrshort{rl} does not rely on labeled
+input-output pairs; instead, it uses evaluative feedback in the form of rewards or
+punishments to guide sequential decision-making \cite{li2017drl}.
+
+\subsection{The Core \acrshort{rl} Framework}
+
+The standard \acrshort{rl} model is built upon a continuous perception-action-learning loop
+\cite{arulkumaran2017deep}:
+
+\begin{itemize}
+    \item \textbf{Agent and Environment:} The agent is the learner/decision-maker,
+    while the environment is everything it interacts with \cite{li2017drl}.
+
+    \item \textbf{State $(s_t)$:} A representation of the environment at a specific
+    time step that provides the necessary information for the agent to choose an
+    action.
+
+    \item \textbf{Action $(a_t)$:} The choice the agent makes, which causes the
+    environment to transition to a new state \cite{li2017drl}.
+
+    \item \textbf{Reward $(r_t)$:} A scalar signal the agent receives as feedback,
+    indicating the immediate success of its action \cite{arulkumaran2017deep}.
+
+    \item \textbf{Policy $(\pi)$:} The agent's strategy or mapping from states to
+    actions, which defines its behaviour \cite{li2017drl}.
+\end{itemize}
+
+\subsection{\acrshort{mdp}s}
+
+Most \acrshort{rl} problems are formally described as \textbf{\acrshort{mdp}s},
+defined by the 5-tuple $(S, A, P, R, \gamma)$. A key assumption is the
+\textbf{Markov property}, which states that the future is conditionally independent
+of the past given the present state. If the state is not fully visible, the problem is
+treated as a \textbf{\acrshort{pomdp}} \cite{li2017drl,arulkumaran2017deep}.
+
+\subsection{The Exploration-Exploitation Dilemma}
+
+A fundamental challenge in \acrshort{rl} is balancing \textbf{exploration} (trying new
+actions to find better strategies) and \textbf{exploitation} (choosing the
+best-known actions to maximise current rewards) \cite{li2017drl}. Methods like
+$\epsilon$-greedy, where the agent chooses a random action with probability
+$\epsilon$, are commonly used to ensure the environment is sufficiently explored
+\cite{arulkumaran2017deep}.
+
+\subsection{Categories of \acrshort{rl} Algorithms}
+
+\begin{itemize}
+    \item \textbf{Value-Based Methods:} These learn the value function first and
+    derive the policy from it, such as Q-learning (an off-policy method) and \acrshort{sarsa}
+    (an on-policy method).
+
+    \item \textbf{Policy-Based Methods:} These optimise the policy directly by
+    performing gradient ascent on the expected return, such as the REINFORCE
+    algorithm.
+
+    \item \textbf{Actor-Critic Methods:} These combine both approaches; the
+    ``actor'' updates the policy while the ``critic'' evaluates it using a learned
+    value function to reduce variance \cite{li2017drl}.
+\end{itemize}
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{\acrshort{drl} Overview}
+% ─────────────────────────────────────────────────────────────────────────────
+
+\acrshort{drl} is the integration of \acrshort{rl}
+with deep neural networks to create autonomous agents capable of learning
+optimal behaviours through trial and error \cite{li2017drl}. While traditional \acrshort{rl}
+focuses on an agent interacting with its environment to maximise a scalar reward,
+deep learning provides the powerful function approximation and representation
+learning capabilities needed to scale these methods to high-dimensional problems
+\cite{arulkumaran2017deep}.
+
+\subsection{Central \acrshort{drl} Algorithms}
+
+\acrshort{drl} algorithms are generally classified into three streams: value-based,
+policy-based, and actor-critic methods \cite{arulkumaran2017deep}:
+
+\begin{itemize}
+    \item \textbf{Value-Based Methods (e.g., \acrshort{dqn}):} These approximate
+    the optimal action-value function, which predicts the expected future reward for
+    taking a specific action in a given state \cite{arulkumaran2017deep}. The landmark
+    \textbf{\acrshort{dqn}} stabilised training using \textbf{experience
+    replay} (sampling from a memory buffer to break temporal correlations) and
+    \textbf{target networks} (keeping weights frozen to reduce fluctuations)
+    \cite{li2017drl}.
+
+    \item \textbf{Policy-Based Methods:} These directly search for an optimal
+    mapping from states to actions using gradient-based or gradient-free
+    optimisation \cite{arulkumaran2017deep}. \textbf{\acrshort{trpo}} ensures stable updates by restricting how much a policy can deviate from
+    its previous version during each step \cite{li2017drl}.
+
+    \item \textbf{Actor-Critic Methods:} These combine the strengths of both
+    approaches; the ``actor'' learns the policy while the ``critic'' evaluates the
+    policy using a value function \cite{arulkumaran2017deep}. A popular example is
+    \textbf{\acrshort{a3c}}, which uses parallel agents
+    to stabilise training and explore the environment more effectively without
+    needing experience replay \cite{li2017drl}.
+\end{itemize}
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{\acrshort{ppo}}
+% ─────────────────────────────────────────────────────────────────────────────
+
+\textbf{\acrshort{ppo}} is a well-regarded deep
+reinforcement learning algorithm designed for stability and efficacy in continuous
+control tasks \cite{taheri2024ppo}. Introduced by researchers at OpenAI, it aims to
+provide the reliability of \acrshort{trpo} while
+utilising only first-order optimisation, making it easier to implement and tune
+\cite{siboo2023ddpg}.
+
+\subsection{Core Concept: Controlled Policy Updates}
+
+The fundamental challenge \acrshort{ppo} addresses is preventing ``catastrophic'' updates
+where a single gradient step moves the policy too far, causing performance to
+collapse:
+
+\begin{itemize}
+    \item \textbf{Iterative Updates:} \acrshort{ppo} iteratively updates the policy to
+    maximise expected rewards.
+
+    \item \textbf{Clipping Mechanism:} It implements a constraint to limit policy
+    changes and prevent large, abrupt deviations from the previous policy
+    \cite{taheri2024ppo}.
+
+    \item \textbf{On-Policy Nature:} \acrshort{ppo} is an on-policy algorithm, meaning it
+    learns from the current policy being executed, rather than using an experience
+    replay buffer to store and reuse old trajectories as off-policy algorithms like
+    \acrshort{ddpg} do \cite{siboo2023ddpg}.
+\end{itemize}
+
+\subsection{Dual-Network Architecture (Actor-Critic)}
+
+\acrshort{ppo} typically utilises an \textbf{Actor-Critic framework} where two networks are
+trained concurrently \cite{taheri2024ppo}:
+
+\begin{itemize}
+    \item \textbf{The Actor:} Responsible for defining the policy, specifying the
+    probability distribution of possible actions in a given state.
+
+    \item \textbf{The Critic:} Provides an estimate of the value of each state,
+    predicting the expected return from that state.
+
+    \item \textbf{Collaborative Training:} The system continuously improves by
+    choosing optimal actions via the actor and accurately evaluating future rewards
+    via the critic.
+\end{itemize}
